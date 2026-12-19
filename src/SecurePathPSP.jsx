@@ -508,10 +508,319 @@ const HANDBOOK_TEORIA = {
       }
     ]
   },
-  5: { subsub: [{ titulo: "Marco ESRM", puntos: ["Enterprise Security Risk Management alineado a objetivos de negocio."] }] },
-  6: { subsub: [{ titulo: "Inspecciones", puntos: ["Revisiones metódicas y auditorías independientes."] }] },
-  7: { subsub: [{ titulo: "Requisitos Legales", puntos: ["Cumplimiento normativo local e internacional."] }] },
-  8: { subsub: [{ titulo: "Documentación", puntos: ["Políticas, directrices y reportes ejecutivos."] }] },
+  5: {
+    mapaConceptual: "Macro: La Seguridad como Habilitador del Negocio (Security as a Business Enabler) ➔ Meso: Ciclo ESRM de 4 Fases (Identificar y Priorizar, Mitigar, Responder e Investigar, Aprender y Mejorar) ➔ Micro: Propiedad del Riesgo en el Dueño del Proceso y Distinción Apetito/Tolerancia.",
+    subsub: [
+      {
+        titulo: "1. Fundamentos y Cambio de Paradigma",
+        puntos: [
+          "Definición de referencia del ESRM (Enterprise Security Risk Management): marco estratégico que vincula directamente la gestión de la seguridad con la misión, la visión y las metas de la organización, en lugar de tratarla como una función técnica aislada.",
+          "Enfoque impulsado por el valor (value-driven), no por el miedo: la inversión en seguridad se justifica por el valor de negocio que protege — continuidad para operar, resguardo de inversiones para crecer y protección de propiedad intelectual para competir — y no por el catálogo de amenazas.",
+          "Diferencia con el modelo tradicional: el modelo tradicional decide qué proteger desde el criterio técnico del área de seguridad; el ESRM parte de los objetivos del negocio y convierte a seguridad en asesor experto que presenta opciones informadas.",
+          "Gestión continua, no proyecto: el ESRM es un ciclo permanente. Una evaluación de riesgos aislada envejece con el entorno; la reevaluación periódica es parte del marco, no una buena práctica opcional.",
+          "Punto de partida del ciclo: identificar y valorar qué activos son verdaderamente vitales para cumplir las metas estratégicas. Sin esa caracterización previa, cualquier priorización de riesgos carece de base."
+        ]
+      },
+      {
+        titulo: "2. El Ciclo ESRM de Cuatro Fases",
+        puntos: [
+          "Fase 1 — Identificar y priorizar riesgos: determinar qué puede afectar a los activos críticos y ordenar esos riesgos por su impacto sobre el negocio, no por su interés técnico.",
+          "Fase 2 — Mitigar riesgos: seleccionar contramedidas proporcionales al nivel de riesgo que atienden, evitando tanto la sobreinversión como la desprotección.",
+          "Fase 3 — Responder e investigar incidentes: cuando el riesgo se materializa, gestionarlo, documentarlo e investigarlo para extraer aprendizaje aprovechable.",
+          "Fase 4 — Aprender y mejorar: mecanismo de mejora continua. Cada incidente, cada cuasi-incidente (near-miss), cada cambio del entorno de amenazas y cada cambio organizacional obliga a actualizar el análisis, refinar las contramedidas y corregir procedimientos.",
+          "Carácter no lineal del ciclo: las cuatro fases se retroalimentan de forma permanente. Sin la cuarta fase, el ESRM degenera en un ejercicio estático que describe el riesgo del año pasado.",
+          "Monitoreo del entorno: la vigilancia constante del contexto social, criminal, legal y tecnológico garantiza que la estrategia responda a la realidad presente y no a la pasada."
+        ]
+      },
+      {
+        titulo: "3. Propiedad del Riesgo, Gobernanza y Rendición de Cuentas",
+        puntos: [
+          "El dueño del riesgo es el dueño del negocio: la decisión final de aceptar o tratar un riesgo corresponde al responsable del proceso o del activo, porque es su operación y su presupuesto los que quedan expuestos.",
+          "Rol del profesional de seguridad: experto técnico que identifica, cuantifica y presenta opciones con su análisis de efectividad y costo. Asesora, no decide por el negocio.",
+          "Error de gobernanza frecuente: que el área de seguridad asuma la aceptación de riesgos que no le pertenecen. Carece de autoridad sobre el activo y distorsiona la línea de responsabilidad de toda la organización.",
+          "Gobernanza: estructuras, políticas y procesos formales que alinean las decisiones de seguridad con la estrategia corporativa y el marco legal aplicable, de modo que la seguridad no actúe por impulso ni por criterio individual.",
+          "Rendición de cuentas (accountability) y transparencia: cada riesgo aceptado se documenta con su nivel, su riesgo residual y la firma del ejecutivo con autoridad para aceptarlo. Protege a la organización, a la gerencia y al propio profesional de seguridad.",
+          "Revisión gerencial (management review): cierre formal de cada ciclo de evaluación, donde la alta dirección revisa resultados, aprueba el tratamiento del riesgo y autoriza el presupuesto para mitigarlo."
+        ]
+      },
+      {
+        titulo: "4. Apetito y Tolerancia al Riesgo",
+        puntos: [
+          "Apetito de riesgo (risk appetite): declaración estratégica del nivel de riesgo que la organización está dispuesta a asumir en la búsqueda de sus objetivos. Se define en el nivel directivo.",
+          "Tolerancia al riesgo (risk tolerance): rango de variación aceptable en situaciones operacionales concretas. Opera dentro del apetito declarado.",
+          "Relación entre ambos: son complementarios, nunca sinónimos. El apetito fija el marco estratégico; la tolerancia define el margen admisible en la operación diaria.",
+          "Aplicación práctica: ante un riesgo de probabilidad alta y consecuencia baja, el tratamiento se gradúa según la política de aceptación de la organización, buscando eficiencia en el control y no la eliminación total del riesgo.",
+          "Gestionar no es eliminar: el riesgo cero no existe y perseguirlo resulta económicamente inviable. El objetivo del ESRM es mantener la exposición dentro de lo tolerable, con riesgo residual conocido y aceptado de forma consciente."
+        ]
+      },
+      {
+        titulo: "5. Ruptura de Silos y Convergencia",
+        puntos: [
+          "Eliminación de silos: el riesgo no respeta los límites de los organigramas. Un mismo evento puede afectar simultáneamente a personas, información, instalaciones y reputación, por lo que exige una visión coordinada.",
+          "Colaboración interdisciplinaria: Recursos Humanos, Tecnología de la Información y Operaciones aportan información y controles que el área de seguridad no posee por sí sola. Excluirlos genera puntos ciegos en la evaluación.",
+          "Convergencia física y cibernética: ambos dominios comparten activos y vectores de ataque; tratarlos por separado deja expuestas las dependencias entre uno y otro.",
+          "Participación de los propietarios de activos en la priorización: conocen el valor real del activo dentro de la operación, de modo que su intervención alinea las decisiones de tratamiento con las prioridades del negocio.",
+          "Identificación de partes interesadas (stakeholders): paso inicial de toda implementación. Determina con quién se construye el programa, quién decide y quién debe quedar informado.",
+          "Cultura de seguridad: sin respaldo visible de la alta dirección y sin apropiación por parte de las áreas, el ESRM queda en el papel. La cultura es condición de la implementación, no su consecuencia."
+        ]
+      },
+      {
+        titulo: "6. Medición, Comunicación Ejecutiva y Marcos Relacionados",
+        puntos: [
+          "Medición del éxito: el ESRM mide resultados de negocio — cuánto riesgo se redujo, cuánto valor se protegió, si el riesgo residual se mantiene dentro del apetito — y no insumos como el presupuesto ejecutado o el número de incidentes reportados.",
+          "Métricas alineadas al negocio: los indicadores de seguridad se expresan en el mismo lenguaje que los indicadores corporativos, lo que permite integrarlos en los cuadros de mando (dashboards) de la dirección.",
+          "Comunicación basada en riesgos: a la alta gerencia se le presenta el impacto, el valor en riesgo, las opciones con su relación costo-beneficio y una recomendación. El detalle técnico de vulnerabilidades corresponde al informe técnico, no al ejecutivo.",
+          "Lenguaje común de riesgos: una terminología compartida en toda la compañía permite comparar y consolidar riesgos de distinta naturaleza y evita que cada área califique con criterios propios.",
+          "Relación con el ISO 31000: son complementarios. El ISO 31000 fija principios universales de gestión de riesgos aplicables a cualquier dominio; el ESRM los adapta al dominio de la seguridad corporativa en terminología, proceso y roles. Pueden convivir sin conflicto.",
+          "Relación con la continuidad del negocio y la resiliencia: la resiliencia complementa a la mitigación. Una organización resiliente absorbe el impacto y recupera sus operaciones críticas cuando el riesgo se materializa pese a los controles."
+        ]
+      }
+    ]
+  },
+  6: {
+    mapaConceptual: "Macro: Tres Herramientas Distintas (Survey descriptivo ➔ Assessment analítico ➔ Audit de conformidad) ➔ Meso: Ciclo de Auditoría (Alcance, Revisión Documental, Campo, Hallazgos, Informe, Seguimiento) ➔ Micro: Independencia del Auditor, Evidencia Objetiva y Priorización por Riesgo.",
+    subsub: [
+      {
+        titulo: "1. Survey, Assessment y Audit: Tres Herramientas con Propósitos Distintos",
+        puntos: [
+          "Security Survey (encuesta o estudio): es descriptivo y responde a la pregunta qué existe. Levanta el inventario del estado actual de la instalación y su entorno.",
+          "Security Assessment (evaluación): es analítico y responde a cuál es el riesgo. Cruza activos, amenazas y vulnerabilidades para cuantificar la exposición.",
+          "Security Audit (auditoría): es evaluativa de conformidad y responde a si se cumple lo establecido. Contrasta la práctica real contra políticas, estándares y objetivos definidos.",
+          "Uso combinado: un programa maduro aplica las tres en momentos diferentes del ciclo. No son sinónimos ni etapas sustituibles entre sí.",
+          "Clasificación por parte interesada (alineada con la ISO 19011): auditoría de primera parte, cuando la organización se audita a sí misma; de segunda parte, cuando la audita un cliente, socio o contratante; de tercera parte, cuando la realiza un organismo externo independiente como una certificadora o un regulador. Cada nivel aporta un grado distinto de independencia."
+        ]
+      },
+      {
+        titulo: "2. Preparación: Alcance, Documentos y Planificación",
+        puntos: [
+          "Definición previa de alcance y objetivos: delimita qué se evalúa, con qué metodología y qué queda fuera. Sin esta frontera, la auditoría se dispersa y sus conclusiones no son interpretables.",
+          "Documentos esenciales para preparar la auditoría: políticas, procedimientos, el último informe de riesgos y los contratos de servicios de seguridad. Son los criterios contra los cuales se evalúa la conformidad.",
+          "Revisión documental previa (desk audit): examen de políticas, manuales, bitácoras y planos antes de pisar la instalación. Permite conocer lo que debería estar ocurriendo y detectar desviaciones en campo con mayor precisión.",
+          "Reunión de apertura (kick-off): alinea expectativas con el auditado, confirma el alcance, los tiempos y los interlocutores, y reduce la fricción durante el trabajo de campo.",
+          "Listas de verificación estandarizadas: garantizan cobertura uniforme y comparabilidad entre sedes y entre ciclos, siempre que no sustituyan el juicio profesional del auditor.",
+          "Muestreo representativo: en instalaciones grandes o con múltiples sedes, se elige una muestra de áreas críticas para inferir el estado del control general cuando auditar todo resulta inviable en tiempo y recursos."
+        ]
+      },
+      {
+        titulo: "3. Independencia, Objetividad y Escepticismo Profesional",
+        puntos: [
+          "Independencia del auditor: condición esencial para que el resultado sea válido y confiable. Quien audita no debe haber diseñado ni operar el control que evalúa.",
+          "Escepticismo profesional: el auditor no asume que lo documentado se cumple. Contrasta la afirmación con evidencia verificable, en especial cuando el auditado presenta su propio desempeño.",
+          "Conflicto del profesional de seguridad que audita su propio programa: pierde independencia. Para una evaluación creíble se requiere un auditor interno de otra área o un tercero externo.",
+          "Objetividad en la redacción: los hallazgos se sustentan en hechos observados y no en opiniones ni críticas personales, porque el informe puede tener consecuencias laborales y legales."
+        ]
+      },
+      {
+        titulo: "4. Técnicas de Campo y Evidencia de Auditoría",
+        puntos: [
+          "Enfoque multi-método: el recorrido físico detecta deficiencias visibles, las entrevistas revelan cómo se opera en la práctica, la revisión de procedimientos muestra lo que debería hacerse y las pruebas funcionales verifican que los sistemas respondan. Ninguna técnica por separado cubre todos los tipos de vulnerabilidad.",
+          "Evidencia de auditoría: información o registro — fotografías, logs, bitácoras — que sustenta cada hallazgo y lo hace verificable por un tercero. Sin evidencia objetiva, el hallazgo carece de peso técnico y legal.",
+          "Documentación fotográfica fechada: deja constancia de la condición encontrada en el momento de la inspección y elimina la discusión posterior sobre interpretaciones subjetivas.",
+          "Entrevistas al personal operativo: revelan la brecha entre el procedimiento escrito y la ejecución cotidiana, que es donde se alojan las vulnerabilidades procedimentales.",
+          "Pruebas de intrusión física controladas: verifican empíricamente si las barreras, la detección y la respuesta funcionan ante un intento real, en lugar de suponerlo a partir de la especificación.",
+          "Revisión de registros de mantenimiento y bitácoras de incidentes: muestra la degradación acumulada del sistema y los patrones recurrentes que un recorrido puntual no revela."
+        ]
+      },
+      {
+        titulo: "5. Alcance Material: Qué se Audita en una Instalación",
+        puntos: [
+          "Envolvente física y perímetro: integridad de cercas, muros, techos y aberturas; vigencia de los planos arquitectónicos contra lo construido realmente.",
+          "Control de accesos y credenciales: altas, cambios y bajas; control de llaves y credenciales maestras, con registro de quién las tiene, control de duplicados y trazabilidad.",
+          "Sistemas técnicos: iluminación de seguridad, comunicaciones y radiofrecuencia, energía de respaldo, protección de las salas de equipos contra intrusión y sabotaje, y nivel de integración entre subsistemas.",
+          "Procesos de personas: selección y validación de antecedentes, competencias y capacitación, control de visitantes y contratistas.",
+          "Información y cumplimiento: protección de datos y documentación sensible, protocolos de destrucción documental, licencias y permisos vigentes, cobertura de pólizas y análisis de cumplimiento legal.",
+          "Seguridad humana: rutas de evacuación, señalización y procedimientos de respuesta ante incidentes críticos. Una salida de emergencia bloqueada se comunica de inmediato al auditado para su corrección urgente, documentando tanto el hallazgo como el aviso, sin esperar al informe final.",
+          "Coherencia entre política escrita y práctica: un procedimiento documentado que no se ejecuta no ofrece protección real; constituye una vulnerabilidad procedimental y se reporta como tal."
+        ]
+      },
+      {
+        titulo: "6. Hallazgos, Informe y Comunicación",
+        puntos: [
+          "Hallazgo frente a recomendación: el hallazgo es descriptivo y objetivo — documenta lo observado con su evidencia, sin interpretación. La recomendación es prescriptiva — propone qué hacer. Separarlos permite que la gerencia entienda qué existe antes de decidir qué cambiar.",
+          "Estructura del informe de referencia: objetivo, alcance, metodología, hallazgos tanto de conformidad como de no conformidad, conclusiones y recomendaciones. Reportar solo lo negativo distorsiona el estado real del programa.",
+          "Resumen ejecutivo: traduce el hallazgo técnico a impacto de negocio y decisión de inversión, porque la alta dirección decide sobre esa base y no sobre el detalle técnico.",
+          "Priorización por riesgo: ante un conjunto amplio de recomendaciones, se atienden primero las no conformidades mayores asociadas a riesgos altos. Una no conformidad menor en un área de baja consecuencia puede esperar.",
+          "Borrador al auditado antes del informe final: permite corregir errores de hecho y construir la aceptación de los hallazgos, sin que el auditor ceda en el fondo de lo observado.",
+          "Comunicación de hallazgos negativos en el cierre: se presentan con evidencia, en términos de riesgo y no de culpa, para que el auditado los asuma como insumo de mejora."
+        ]
+      },
+      {
+        titulo: "7. Seguimiento, Madurez y Mejora Continua",
+        puntos: [
+          "Plan de seguimiento (audit follow-up plan): define quién verificará la implementación de las acciones correctivas, cuándo y cómo. Una auditoría sin seguimiento es un ejercicio incompleto.",
+          "Acciones correctivas y preventivas (CAPA): aseguran que los hallazgos se remedien en los plazos acordados y que el mismo riesgo no reaparezca en el siguiente ciclo.",
+          "Consecuencia de no auditar periódicamente: el programa se degrada sin que la gerencia lo note — procedimientos que dejan de aplicarse, sistemas que acumulan fallas — hasta que un incidente revela las brechas.",
+          "Frecuencia recomendada: ciclos regulares predefinidos, que generan continuidad y permiten ver tendencias, combinados con auditorías no programadas ante cambios significativos como reorganizaciones, expansiones o cambios en el entorno de amenazas. La periodicidad del ciclo regular depende del nivel de riesgo.",
+          "Madurez del programa en escala progresiva: documentado (existe en papel), implementado (se ejecuta), medido (tiene métricas), gestionado (se decide con base en esas métricas) y optimizado (mejora continua). Un programa con mucha tecnología o muchos años puede tener madurez baja si no está documentado ni medido.",
+          "Indicadores de desempeño de la auditoría: permiten evaluar cuantitativamente si las inspecciones están generando correcciones efectivas y no solo informes. Al auditar un programa de guardias, los indicadores relevantes son de efectividad operacional — cobertura de puestos, tiempo de respuesta y cumplimiento de rondas — y no de esfuerzo ni de costo.",
+          "Historial de auditorías y lecciones aprendidas: permite comparar ciclos, detectar hallazgos recurrentes y acreditar la debida diligencia de la organización ante un tercero.",
+          "Benchmarking: compara prácticas, métricas y madurez contra organizaciones similares para identificar brechas y mejores prácticas, como herramienta de mejora continua y no de justificación presupuestal."
+        ]
+      }
+    ]
+  },
+  7: {
+    mapaConceptual: "Macro: La Ley como Piso Mínimo y el Estándar como Mejor Práctica ➔ Meso: Cuatro Bloques Normativos (Seguridad Privada, Trabajo, Datos Personales, Penal y Sectorial) ➔ Micro: Límites del Uso de la Fuerza, Expectativa Razonable de Privacidad y Responsabilidad Solidaria.",
+    subsub: [
+      {
+        titulo: "1. Jerarquía entre la Ley y el Estándar",
+        puntos: [
+          "La ley y los estándares no se contradicen, se complementan: la norma legal establece el piso mínimo no negociable y el estándar de referencia aporta la mejor práctica por encima de ese piso.",
+          "Criterio de aplicación cuando la normativa local exige menos que el estándar: se cumple la ley como mínimo obligatorio y se recomienda el estándar cuando el nivel de riesgo lo justifique, documentando la decisión y su fundamento.",
+          "Concurrencia de normas: el marco regulatorio no es excluyente. Varias normas aplican a la vez en sus respectivos ámbitos, y cumplir una no exime de las demás.",
+          "Responsabilidad de la organización: identificar todos los requisitos legales aplicables a su actividad, su sector y su ubicación, y acreditar su cumplimiento. El desconocimiento de la norma no es defensa."
+        ]
+      },
+      {
+        titulo: "2. Marco de la Seguridad Privada en el Perú",
+        puntos: [
+          "Ley 28879, Ley de Servicios de Seguridad Privada: regula habilitaciones, uniformes, armamento y funciones de las empresas del rubro.",
+          "Actividades expresamente prohibidas por la Ley 28879: ejercer funciones exclusivas de la Policía Nacional — investigación criminal, detenciones fuera de la flagrancia e inteligencia del Estado.",
+          "DS 003-2011-IN, reglamento de la ley: fija los elementos mínimos del contrato de servicio — identificación de las partes, número de habilitación ante el MININTER, descripción detallada del servicio, número de efectivos y sus calificaciones, responsabilidades, condiciones de uso de armas y procedimientos de coordinación con la autoridad.",
+          "Personal armado: requiere licencia de uso de armas emitida por la SUCAMEC, capacitación aprobada en manejo seguro y porte limitado a los tipos de arma autorizados para seguridad privada. El incumplimiento compromete al trabajador y a la empresa.",
+          "Armas no letales: los dispositivos de electrochoque y similares también están alcanzados por la norma de seguridad privada; portarlos sin la homologación correspondiente constituye infracción sancionable.",
+          "Obligación del contratante: verificar que la empresa de seguridad cuente con habilitación vigente antes de contratarla, y mantener esa verificación durante toda la relación."
+        ]
+      },
+      {
+        titulo: "3. Límites Legales de la Actuación del Personal de Seguridad",
+        puntos: [
+          "Uso de la fuerza: debe ser proporcional a la agresión, aplicarse como último recurso tras agotar las medidas no coercitivas y limitarse a lo estrictamente necesario para repeler la amenaza.",
+          "Protocolos escritos y capacitados: sin procedimientos documentados y entrenados, cada actuación queda al criterio individual del agente y expone a la empresa a responsabilidad penal por lesiones o abuso de autoridad.",
+          "Privación de libertad: el personal privado no es policía. La retención solo procede en los supuestos de flagrancia que fija la ley, y el sospechoso debe entregarse de inmediato a la autoridad policial. Exceder ese marco configura el delito de secuestro o coacción.",
+          "Retención de documentos de identidad: retener o decomisar el documento de un visitante vulnera el derecho a la libre circulación y a la identidad. La práctica correcta es registrar los datos y devolverlo en el acto.",
+          "Inspección corporal y revisión de pertenencias: requiere base contractual o reglamentaria, consentimiento informado y procedimiento uniforme, y debe revisarse con el área legal antes de implementarse.",
+          "Marco Ruggie de Naciones Unidas sobre empresas y derechos humanos: impone a la organización respetar los derechos humanos en todas sus operaciones, incluida la seguridad — fuerza proporcional y documentada, prohibición de tratos degradantes y respeto de la libertad de las personas."
+        ]
+      },
+      {
+        titulo: "4. Privacidad, Datos Personales y Videovigilancia",
+        puntos: [
+          "Ley 29733 de Protección de Datos Personales: las grabaciones de video y los registros de acceso son datos personales. Su tratamiento exige finalidad declarada, aviso visible, acceso restringido y plazos de conservación definidos.",
+          "Expectativa razonable de privacidad: las cámaras no pueden instalarse en baños, vestuarios ni salas de lactancia bajo ninguna justificación, y su uso debe limitarse a fines de seguridad.",
+          "Cámaras orientadas a propiedades vecinas o a la vía pública: pueden invadir la privacidad de terceros y vulnerar la norma de datos, por lo que el ángulo de visión debe limitarse al predio propio.",
+          "Grabación de audio oculta: la captación clandestina de conversaciones vulnera el secreto de las comunicaciones y puede configurar delito contra la intimidad cuando no media autorización judicial ni consentimiento.",
+          "Plazo de retención de grabaciones: ni el estándar de referencia ni la Ley 29733 fijan un período universal. El principio es conservar solo el tiempo necesario para la finalidad declarada — en la práctica, un rango de quince a noventa días. La retención indefinida vulnera el principio de minimización; si existe una investigación en curso, la grabación se preserva de forma específica.",
+          "Alcance extraterritorial del GDPR: si la organización trata datos de residentes europeos, el reglamento europeo puede aplicarle con independencia de dónde esté domiciliada, y no solo al área de tecnología."
+        ]
+      },
+      {
+        titulo: "5. Responsabilidad Corporativa y Debida Diligencia",
+        puntos: [
+          "Responsabilidad solidaria (vicarious liability): la empresa principal puede responder ante terceros por los actos del personal de la contrata. Ninguna cláusula contractual la libera frente a la víctima.",
+          "Responsabilidad penal de las personas jurídicas: la organización puede ser sancionada penalmente por actos de corrupción o delitos cometidos por sus colaboradores o intermediarios en su beneficio.",
+          "Negligencia en el cumplimiento: cuando el riesgo estaba identificado y documentado y no se adoptó ninguna medida, la organización enfrenta una exposición agravada ante el daño consumado.",
+          "Debida diligencia legal en la contratación: verificar habilitaciones, licencias de armas, pólizas, cumplimiento laboral y antecedentes del proveedor antes de firmar, y homologarlo periódicamente después.",
+          "Cláusulas contractuales con proveedores de tecnología: deben incluir el cumplimiento de la normativa de datos y la asignación de responsabilidad ante fallas, vulnerabilidades o brechas del equipo o del software suministrado.",
+          "Manejo de evidencia y cadena de custodia: sin un procedimiento formal que registre quién recolecta, traslada y conserva cada elemento, la prueba pierde valor jurídico en un proceso."
+        ]
+      },
+      {
+        titulo: "6. Otros Marcos Normativos Concurrentes",
+        puntos: [
+          "Seguridad y salud en el trabajo (Ley 29783): obliga a contar con política de SST, identificar peligros, evaluar riesgos con medidas de control proporcionales e investigar los accidentes de trabajo. Un incidente de seguridad que lesiona a un trabajador activa simultáneamente esta norma y la de seguridad privada.",
+          "Normativa sectorial: minería, banca, hidrocarburos y otros sectores imponen requisitos propios que conviven con el marco general, como el DS 024-2016-EM en minería.",
+          "Derecho laboral y convenios colectivos: condicionan jornadas, turnos, descansos y la implementación de controles sobre el personal; también la contratación de personal extranjero.",
+          "Defensa civil, códigos de construcción y seguridad humana: fijan rutas de evacuación, resistencia al fuego, señalización y aforos que el diseño de seguridad debe respetar. Ninguna contramedida física puede bloquear una vía de evacuación.",
+          "Medio ambiente y residuos peligrosos, transparencia y antisoborno, prevención de lavado de activos, protección de infraestructura crítica, propiedad intelectual y secretos industriales, delitos informáticos y permisos aeronáuticos para drones: todos imponen obligaciones concretas al programa de seguridad.",
+          "Coordinación con el área legal: toda política, protocolo de uso de la fuerza o control sobre personas se valida con asesoría jurídica antes de su implementación, no después del incidente."
+        ]
+      },
+      {
+        titulo: "7. Gestión del Cumplimiento",
+        puntos: [
+          "Matriz de cumplimiento legal: centraliza, da seguimiento y actualiza todas las obligaciones legales, licencias y normas aplicables, previniendo brechas e incumplimientos.",
+          "Auditoría legal periódica: verifica que lo exigido por la norma se cumpla en la práctica y detecta vencimientos de licencias y permisos antes de que los detecte la autoridad.",
+          "Registro de cambios regulatorios y jurisprudencia: la norma y su interpretación cambian; un programa que no se actualiza queda desalineado sin que nadie lo advierta.",
+          "Documentación del programa: políticas escritas, difundidas y acusadas de recibo por el personal. Una política que no se comunica no es exigible y no acredita diligencia.",
+          "Resultado esperado: un programa que opera dentro del marco legal, con las licencias vigentes, la documentación completa y la capacidad de acreditar su diligencia ante una autoridad, un asegurador o un tribunal."
+        ]
+      }
+    ]
+  },
+  8: {
+    mapaConceptual: "Macro: La Documentación como Prueba de Debida Diligencia ➔ Meso: Tres Audiencias (Resumen Ejecutivo, Informe Técnico, Bitácora Operativa) ➔ Micro: Hallazgo Objetivo, Específico y Sustentado en Evidencia.",
+    subsub: [
+      {
+        titulo: "1. Para Qué Sirve Documentar",
+        puntos: [
+          "Función probatoria: la documentación formal es lo que acredita la debida diligencia de la organización ante un tribunal, un regulador o un asegurador. Sin registro, la medida adoptada no existe a efectos legales.",
+          "Función de gobernanza: da trazabilidad y consistencia al programa. Lo que no está escrito depende del criterio de quien esté de turno y se pierde con la rotación del personal.",
+          "Función de continuidad operativa: permite que el programa sobreviva al cambio de personas. El conocimiento que solo vive en la cabeza del responsable se va con él.",
+          "Consecuencia de la ausencia de documentación: el programa se vuelve subjetivo, no auditable y no defendible, por bien ejecutado que esté en la práctica."
+        ]
+      },
+      {
+        titulo: "2. El Informe de Evaluación: Estructura y Audiencias",
+        puntos: [
+          "Estructura mínima de referencia: portada, resumen ejecutivo, alcance y metodología, hallazgos documentados por fase (activos, amenazas, vulnerabilidades, riesgos), recomendaciones priorizadas con su relación costo-beneficio, y anexos con la evidencia.",
+          "Resumen ejecutivo frente a informe técnico: el resumen ejecutivo habla el lenguaje del negocio — riesgos, impactos y decisiones de inversión — para la alta gerencia; el informe técnico detalla metodología y evidencia para quienes van a implementar. Son audiencias distintas, no versiones largas y cortas del mismo texto.",
+          "Informe operativo diario frente a informe ejecutivo gerencial: el operativo detalla novedades de campo para el control diario; el ejecutivo sintetiza métricas y tendencias para decidir.",
+          "Sección de alcance y limitaciones: declara qué se evaluó, con qué metodología y qué fuentes, y qué quedó excluido o no pudo evaluarse y por qué. Sin ella, los hallazgos no son interpretables.",
+          "Plan de acción que acompaña al informe: cada acción con responsable nombrado, plazo, recursos requeridos, indicador de cumplimiento y mecanismo de seguimiento. Convierte la recomendación en compromiso ejecutable.",
+          "Recomendaciones accionables: específicas, priorizadas, con el riesgo que mitigan y una estimación de costo. Una recomendación genérica no se puede presupuestar ni verificar.",
+          "Presentación a la gerencia: en reunión formal, partiendo del resumen ejecutivo y en términos de negocio, para que los que deciden entiendan y decidan. Enviar el informe por correo y esperar preguntas desperdicia el trabajo."
+        ]
+      },
+      {
+        titulo: "3. Cómo se Redacta un Hallazgo",
+        puntos: [
+          "Objetividad: el hallazgo describe lo observado, no lo que el auditor opina. La interpretación corresponde a la recomendación, que va aparte.",
+          "Sustento en evidencia: cada hallazgo debe poder respaldarse con documentos, fotografías, registros o entrevistas verificables por un tercero.",
+          "Especificidad: no se escribe que la seguridad es deficiente, sino que una cámara determinada tiene un ángulo muerto que impide cubrir un acceso concreto. Lo específico se corrige; lo genérico se archiva.",
+          "Lenguaje sin jerga excesiva: el informe lo leen gerentes, abogados y aseguradores. El tecnicismo innecesario reduce su utilidad para quien debe decidir.",
+          "Imparcialidad en investigaciones internas: un informe sesgado destruye la justicia laboral, expone a la empresa a demandas por difamación o despido nulo y desacredita al área de seguridad.",
+          "Evidencia visual fechada: las fotografías dejan constancia de la condición encontrada y eliminan la discusión posterior sobre interpretaciones."
+        ]
+      },
+      {
+        titulo: "4. Reportes de Incidente y Cadena de Custodia",
+        puntos: [
+          "Contenido de un reporte de incidente completo: descripción objetiva, hora exacta y lugar preciso, personas involucradas — víctimas, testigos y presuntos responsables —, cronología de los hechos, respuesta del equipo, evidencias recolectadas y preservadas, daños cuantificados y causa raíz identificada.",
+          "Registro cronológico preciso: la hora y el lugar exactos son lo que permite correlacionar el relato con las grabaciones, los registros de acceso y las comunicaciones.",
+          "Firma y validación del supervisor: cierra el reporte, fija la responsabilidad y evita modificaciones posteriores no trazables.",
+          "Cadena de custodia: registra cada persona que recolecta, traslada y custodia la evidencia. Si se rompe, la prueba pierde valor jurídico y la investigación se frustra.",
+          "Alteración o falsificación de registros: configura delito de falsificación, obstrucción a la justicia y encubrimiento, y convierte un error operativo en responsabilidad penal deliberada de los autores y de la empresa.",
+          "Omisión deliberada de registrar un incidente grave: destruye la debida diligencia de la organización ante tribunales y reguladores con el mismo efecto que la falsificación.",
+          "Bitácora de turno (logbook) en garitas y centros de control: es el registro primario de la operación y la primera fuente que se consulta tras un incidente, por lo que su llenado no es un trámite administrativo."
+        ]
+      },
+      {
+        titulo: "5. Registros Vivos del Programa",
+        puntos: [
+          "Registro de riesgos (risk register): herramienta dinámica que documenta cada riesgo, su criticidad, el tratamiento decidido, el responsable, el estado de implementación y el riesgo residual actual. A diferencia del informe de evaluación, que es una fotografía estática, el registro se actualiza de forma continua.",
+          "Documentación de la aceptación formal de riesgos: documento con el riesgo aceptado, su nivel, el riesgo residual y la firma del ejecutivo con autoridad. Protege a la organización, a la gerencia y al profesional de seguridad.",
+          "Excepciones y conformidad del dueño del activo: toda desviación autorizada respecto de la política se registra por escrito y con la conformidad de quien asume la consecuencia.",
+          "Procedimientos operativos estándar (SOP): eliminan la improvisación bajo presión y hacen que la tarea rutinaria y la de emergencia se ejecuten igual, de forma segura y predecible, sea quien sea que esté de turno. Un procedimiento ambiguo es peor que no tenerlo, porque confunde en el momento crítico.",
+          "Inventario documentado de activos de seguridad: ubicación, estado, número de serie y mantenimiento de cámaras, radios, sensores y controles de acceso, para evitar pérdidas y obsolescencia no advertida.",
+          "Registros de mantenimiento, capacitación, simulacros, SLA con proveedores y visitas de fiscalización: cada uno acredita el cumplimiento de una obligación concreta y es lo primero que pide una auditoría.",
+          "Análisis de tendencias de incidentes: convierte el archivo histórico en inteligencia — detecta patrones recurrentes y permite anticipar en lugar de solo reaccionar."
+        ]
+      },
+      {
+        titulo: "6. Control, Confidencialidad y Retención",
+        puntos: [
+          "Clasificación de confidencialidad del informe: los informes de evaluación revelan vulnerabilidades y son, por definición, documentos sensibles. Deben llevar su clasificación, con reglas explícitas sobre quién accede, cómo se guarda y cómo se destruye.",
+          "Deber de confidencialidad del evaluador: la información obtenida pertenece al cliente. No se divulga sin autorización, no se reutiliza como portafolio profesional y se destruye de forma segura cuando deja de ser necesaria.",
+          "Control de versiones de manuales y políticas: permite saber cuándo cambió un procedimiento, quién lo aprobó y qué lo motivó. En una investigación posterior a un incidente, es lo que determina qué procedimiento estaba vigente en ese momento.",
+          "Revisión y actualización periódica: el entorno cambia, la tecnología evoluciona y los procesos dejan obsoletos los procedimientos. Una documentación estática pierde valor y puede inducir a error.",
+          "Políticas de retención y destrucción: conservar solo lo necesario, por el plazo que exige la finalidad y la ley. Para los informes de evaluación, el estándar no fija un plazo universal, pero conservarlos entre cinco y siete años permite comparar evaluaciones sucesivas y acreditar diligencia dentro de los plazos de prescripción habituales.",
+          "Respaldos seguros y cifrados: aseguran la disponibilidad y la recuperación de la documentación crítica y de las grabaciones ante falla, desastre o sabotaje.",
+          "Estandarización de formatos entre sedes: sin plantillas comunes, la casa matriz no puede consolidar datos ni comparar perfiles de riesgo entre plantas, y la gobernanza se desordena."
+        ]
+      },
+      {
+        titulo: "7. Ética Profesional en el Reporte",
+        puntos: [
+          "Integridad del informe: el profesional de seguridad responde con su nombre y sus credenciales por el documento que firma. Un informe que omite vulnerabilidades identificadas es engañoso para quien lo use para decidir.",
+          "Presión del cliente para suprimir hallazgos: la respuesta correcta no es eliminarlos, sino atender la preocupación legítima de confidencialidad mediante la clasificación del documento y el control de su distribución.",
+          "Brecha entre política escrita y práctica real: cuando se detecta, se reporta como vulnerabilidad procedimental. Un procedimiento que no se ejecuta no protege.",
+          "Lecciones aprendidas tras cada incidente: se documentan y se incorporan al programa, incluida la revisión de si una brecha de capacitación influyó en el resultado.",
+          "Resultado esperado: un sistema de información auditable que respalda la gobernanza del programa, sostiene las decisiones de inversión y protege legalmente a la organización."
+        ]
+      }
+    ]
+  },
   9: { subsub: [{ titulo: "Barreras Físicas", puntos: ["Cercas, muros y elementos perimetrales."] }] },
   10: { subsub: [{ titulo: "Control de Accesos", puntos: ["Credenciales, biometría y exclusas."] }] },
   11: { subsub: [{ titulo: "Detección de Intrusos", puntos: ["Sensores volumétricos y perimetrales."] }] },
