@@ -381,14 +381,48 @@ const HANDBOOK_TEORIA = {
         ] 
       },
       { 
-        titulo: "3. Metodología de referencia des las 5 Fases (Inventario y Alcance)", 
+        titulo: "3. Metodología de referencia de las 5 Fases (Inventario y Alcance)", 
         puntos: [
           "Fase 1 (Alcance e Inventario): Definición rigurosa de perímetros físicos, lógicos y temporales. Aplicación de la técnica de las 6 superficies (piso, techo y 4 paredes de un recinto).",
           "Enfoques Metodológicos: Top-Down (desde la dirección estratégica hacia las operaciones) y Bottom-Up (desde las instalaciones hacia el corporativo).",
           "Fase 2 (Clasificación por Sensibilidad): Niveles normalizados como Público, Interno, Confidencial y Restringido / Secret.",
           "Fase 3 y 4 (Valoración y Priorización): Jerarquización mediante Tiers (A, B, C) y análisis de dependencias críticas o Puntos Únicos de Falla (SPOF).",
           "Fase 5 (Gobernanza del Activo): Establecimiento formal de registros maestros, auditorías de inventario y separación estricta entre Propietario (Accountable) y Custodio (Responsible)."
-        ] 
+        ]
+      },
+      {
+        titulo: "4. Las Seis Categorías del Framework de Referencia",
+        puntos: [
+          "Tipos de activo reconocidos: personas, información, instalaciones físicas, equipos y sistemas, actividades y procesos, y reputación. Son seis categorías y conviene conocerlas de memoria.",
+          "Trampa frecuente: la participación de mercado y las ventajas competitivas son conceptos de estrategia empresarial, no categorías de activo del framework. Aparecen como distractor en las preguntas de este subtema.",
+          "Activo primario frente a activo de soporte: los primarios — procesos, información, personas — se apoyan en elementos de soporte como infraestructura, suministro eléctrico y redes. El soporte no es menos importante: su falla detiene al primario.",
+          "Activos bajo control de terceros: los productos almacenados en centros de distribución ajenos siguen siendo parte del inventario de riesgos si son vitales para la cadena propia. Tercerizar la custodia no terceriza el impacto.",
+          "Documentación de activos distribuidos: cuando un sistema reside en otra ubicación geográfica, se registra su ubicación exacta y su dependencia de las redes de transmisión que lo conectan con la sede."
+        ]
+      },
+      {
+        titulo: "5. Criticidad, Valoración e Interdependencias",
+        puntos: [
+          "Criticidad de activo (asset criticality): medida de impacto misional — cuánto afecta a la organización que ese activo falle o se comprometa. Un activo puede ser costoso y de baja criticidad si se repone rápido, o barato y de alta criticidad si su pérdida detiene la operación.",
+          "Método correcto de valoración: evaluar el impacto de la pérdida, el daño o la divulgación sobre la operación, las finanzas y la reputación. No es el valor de mercado, ni el valor asegurado, ni el valor contable en libros.",
+          "Factores que determinan la criticidad: el valor intrínseco del activo, la consecuencia de su pérdida y la dificultad o el costo de reponerlo. El costo de adquisición y los años de depreciación no son criterios de criticidad.",
+          "Tiempo máximo de interrupción aceptable (MTD): periodo máximo que el activo puede estar inactivo antes de que el daño sea inaceptable. Traduce la criticidad a términos temporales y es la bisagra con la continuidad del negocio.",
+          "Interdependencia y efecto dominó: un activo de bajo valor puede ser muy crítico si sostiene el funcionamiento de otros vitales. Si el activo base falla, el sistema completo puede colapsar.",
+          "Activos intangibles: se valoran mediante evaluación cualitativa del impacto en el negocio si la información se filtra o se destruye. Excluirlos por ser difíciles de cuantificar deja fuera lo que suele ser más valioso.",
+          "Criterio de priorización al cerrar la caracterización: impacto sobre la misión organizacional, seguridad de las personas —la vida siempre primero— y continuidad operacional, combinados. No se prioriza por valor monetario ni por la regla de Pareto."
+        ]
+      },
+      {
+        titulo: "6. Registro, Gobernanza y Mantenimiento del Inventario",
+        puntos: [
+          "Información mínima que debe documentarse por activo: descripción de qué es, ubicación, valor o criticidad, propietario o custodio, dependencias en ambos sentidos e impacto de su pérdida o compromiso.",
+          "Características de la documentación: precisa, estructurada, formalmente aprobada y mantenida al día de forma continua. Un inventario que no se actualiza deja desprotegidas las operaciones nuevas.",
+          "Consecuencia de un inventario desactualizado ante un cambio de procesos: el plan protege activos obsoletos y descuida los nuevos, generando una falsa sensación de seguridad.",
+          "Momento de incorporar un activo nuevo: de inmediato, caracterizándolo y valorándolo antes de evaluar sus amenazas o vulnerabilidades. Esperar al primer incidente invierte el orden del método.",
+          "Rol de la alta dirección: validar y aprobar el inventario y las valoraciones críticas que presentan los dueños de proceso. No ejecuta el conteo ni el levantamiento, pero responde por el resultado.",
+          "Relación con la normativa de infraestructura crítica: el inventario es lo que revela qué instalaciones quedan sujetas a mandatos especiales por su impacto nacional.",
+          "Conflicto entre criterio técnico y criterio comercial: cuando la gerencia prioriza activos por su valor comercial e ignora otros de consecuencia catastrófica, el profesional de seguridad demuestra con la caracterización cuál es el impacto real y deja constancia de su recomendación."
+        ]
       }
     ]
   },
@@ -411,8 +445,65 @@ const HANDBOOK_TEORIA = {
           "Intención (Intent): Motivación psicológica, ideológica, financiera o geopolítica que impulsa al actor hostil a perpetrar un ataque.",
           "Capacidad (Capability): Recursos financieros, equipamiento táctico, armamento, especialización técnica y redes de apoyo con que cuenta el agresor.",
           "Oportunidad (Opportunity): Ventanas temporales, fallas de supervisión, deficiencias perimetrales y condiciones que reducen el costo operativo del ataque.",
-          "Ecuación del Amenazante: Un actor con alta intención y alta capacidad pero sin oportunidad operativa no puede concretar exitosamente el evento hostil."
-        ] 
+          "Ecuación del Amenazante: Un actor con alta intención y alta capacidad pero sin oportunidad operativa no puede concretar exitosamente el evento hostil.",
+          "Factores que componen la capacidad: recursos financieros y logísticos, conocimiento técnico, acceso a herramientas o armamento y experiencia operacional previa. El nivel educativo formal del adversario no es un factor de capacidad.",
+          "Amenaza creíble frente a amenaza teórica: sin capacidad operativa real, la amenaza es teórica por mucha intención que exista. Confundirlas lleva a invertir contra adversarios que no pueden ejecutar."
+        ]
+      },
+      {
+        titulo: "3. Caracterización del Agente y las Tres Dimensiones",
+        puntos: [
+          "Threat Characterization: busca entender al agente en profundidad — qué lo motiva, si tiene intención de actuar, si puede ejecutarlo y si lo ha hecho antes. Ese perfil es lo que permite diseñar una protección dirigida y no genérica.",
+          "Las tres dimensiones del Threat Analysis de referencia: Existencia, es decir si la amenaza aplica a esta instalación concreta; Probabilidad, qué tan factible es que ocurra; y Consecuencia, cuál sería el impacto si ocurre. Las tres combinadas determinan el tratamiento.",
+          "Perfil de amenaza adversarial (Threat Profile): debe contener el agente, su motivación, su capacidad, sus métodos de ataque o modus operandi y sus antecedentes históricos.",
+          "Modus operandi y tácticas, técnicas y procedimientos (TTP): describen cómo actúa el adversario en la práctica, y son lo que permite anticipar su recorrido y no solo su existencia.",
+          "Agente accidental frente a agente deliberado: el accidental causa daño sin intención — error humano, negligencia, falla de juicio; el deliberado actúa con propósito. La distinción determina el tipo de control, porque al accidental no se le disuade.",
+          "Diferencia entre safety y security: ante un incendio por descuido y un sabotaje deliberado que producen la misma pérdida, la clave es la causa. Safety atiende lo accidental y lo natural; security atiende lo malicioso de origen humano, que es para lo que se diseña el sistema de protección física."
+        ]
+      },
+      {
+        titulo: "4. Design Basis Threat (DBT)",
+        puntos: [
+          "Definición: el DBT define la amenaza más severa razonablemente creíble contra la cual el sistema de protección debe diseñarse. Se usa principalmente en instalaciones de alta consecuencia — nucleares, infraestructura crítica, instalaciones gubernamentales de alto valor.",
+          "Contenido necesario para que sirva de base a la evaluación de vulnerabilidades: tipo de amenaza, tácticas, modo de operación, capacidades, niveles y probabilidad de ocurrencia, además de motivación, vehículos, armas, herramientas y explosivos. Debe abarcar todo el sitio, no solo el punto más protegido.",
+          "Carácter sensible del DBT: detalla el adversario contra el que se protege la instalación. Filtrado, ese mismo documento le indica a un adversario real dónde el sistema es más débil, por lo que su clasificación y distribución se controlan estrictamente.",
+          "Función de diseño: el DBT convierte el análisis de amenazas en un requisito de ingeniería verificable, porque fija contra qué capacidad concreta debe medirse el retardo y la respuesta."
+        ]
+      },
+      {
+        titulo: "5. La Amenaza Interna (Insider Threat)",
+        puntos: [
+          "Rasgo distintivo: el insider posee acceso legítimo y conocimiento profundo de los controles, lo que lo hace más difícil de detectar que un adversario externo. Los controles perimetrales no lo frenan porque ya está dentro.",
+          "Error metodológico de omitirla: concentrar todo el análisis en amenazas externas deja sin cubrir al actor que menos barreras necesita superar.",
+          "El exempleado con acceso previo y resentimiento explícito combina las tres variables del modelo — intención, capacidad y oportunidad — y por eso suele superar en prioridad a amenazas externas más vistosas.",
+          "Competidores comerciales: aunque no siempre actúen con intención criminal, pueden recurrir al espionaje industrial o al sabotaje para ganar ventaja, por lo que forman parte legítima del catálogo de amenazas.",
+          "Activos en mayor riesgo ante espionaje industrial: la información confidencial, la propiedad intelectual, las fórmulas y las estrategias comerciales no públicas, es decir los intangibles de valor estratégico."
+        ]
+      },
+      {
+        titulo: "6. Fuentes de Información e Inteligencia",
+        puntos: [
+          "Historial de incidentes propio: es la fuente de mayor valor probatorio porque refleja lo que realmente ocurrió en esa instalación y no lo que ocurre en promedio en el sector.",
+          "Fuentes abiertas (OSINT) y reportes policiales o sectoriales: aportan el contexto criminal y las tendencias del entorno que el historial interno no captura.",
+          "Credibilidad de la fuente: una fuente de alta credibilidad es verificable, trazable y consistente con otras. Las conclusiones del análisis heredan la calidad de las fuentes que las sustentan.",
+          "Juicio experto: herramienta estándar cuando no existen datos estadísticos suficientes. Aporta una estimación cualitativa informada basada en experiencia, contexto e historial, y se documenta como tal, no como dato duro.",
+          "Entorno geopolítico y social: cambios legales, inestabilidad social y delincuencia local alteran la probabilidad de ataque, por lo que su monitoreo forma parte del análisis y no es un añadido de contexto.",
+          "Período de evaluación y análisis de tendencias: delimitan la ventana temporal del estudio y permiten detectar patrones de cambio en la criminalidad que afectarán a la organización a futuro, en lugar de solo describir el pasado.",
+          "Amenazas emergentes: peligros o modos de operación nuevos — drones, ataques a sistemas físicos — poco frecuentes hasta hace poco, que el catálogo debe incorporar mediante revisión periódica.",
+          "Consecuencia de evaluar sobre supuestos no contrastados: se construye una prioridad falsa y el presupuesto se destina a riesgos que no son los reales."
+        ]
+      },
+      {
+        titulo: "7. Escalas, Priorización y Producto Final",
+        puntos: [
+          "Escalas de probabilidad: la metodología de referencia usa escalas cualitativas ordinales, típicamente de tres a cinco niveles, porque la mayoría de las amenazas carece de datos históricos que justifiquen precisión estadística. Lo crítico es definir y documentar qué significa cada nivel.",
+          "Dificultad de estimar la probabilidad de un adversario humano: a diferencia de un evento natural, el adversario decide, se adapta y reacciona a las contramedidas, de modo que su frecuencia pasada no proyecta linealmente hacia el futuro.",
+          "Criterio de priorización: combina probabilidad y consecuencia. Una amenaza de alta probabilidad y baja consecuencia puede quedar por debajo de una de baja probabilidad y consecuencia catastrófica, como la pérdida de vidas.",
+          "Orden metodológico obligatorio: el análisis de amenazas se realiza después de la caracterización de activos, porque solo se puede evaluar qué amenaza a algo una vez que se sabe qué es ese algo y cuánto vale.",
+          "Aporte al cálculo del riesgo: el análisis de amenazas entrega la componente de probabilidad que, junto con la vulnerabilidad y la consecuencia, define el riesgo inherente.",
+          "Requisito del informe: cada amenaza documentada debe poder rastrearse hasta su fuente, con las asunciones explícitas, para que un tercero pueda auditar la conclusión.",
+          "Influencia en el diseño posterior: el perfil de amenaza determina qué barreras, qué tecnología de detección y qué tiempos de respuesta debe dimensionar el diseño del sistema."
+        ]
       }
     ]
   },
@@ -461,7 +552,29 @@ const HANDBOOK_TEORIA = {
           "Trampa de Examen 1: Pensar que Mitigación es igual a Eliminación. La mitigación solo reduce la severidad, no elimina la vulnerabilidad de raíz.",
           "Trampa de Examen 2: Documentar solo vulnerabilidades técnicas (CCTV, alarmas). Las administrativas causan la gran mayoría de problemas reales.",
           "Regla de Priorización: Las vulnerabilidades Críticas (Niveles 8-10) deben remediarse inmediatamente (0-7 días), sin importar si el costo es alto, ya que el riesgo empresarial lo justifica."
-        ] 
+        ]
+      },
+      {
+        titulo: "6. Técnicas de Identificación y Entregable",
+        puntos: [
+          "Enfoque multi-método: es el más completo porque cada técnica revela un tipo distinto de deficiencia. El recorrido físico detecta lo visible, las entrevistas revelan los vacíos de procedimiento, la revisión documental identifica lo que debería existir y las pruebas funcionales verifican que los sistemas respondan.",
+          "Evaluación basada en escenarios: recomendada para infraestructura crítica. En vez de listar vulnerabilidades abstractas, se construye el escenario completo del agente — motivación, capacidad, modus operandi — y se analiza cómo recorrería la instalación.",
+          "Revisión de bitácoras y registros de acceso: detecta anomalías, accesos fuera de horario y credenciales inactivas que aún otorgan ingreso, que un recorrido visual no puede ver.",
+          "Pruebas de penetración física controladas: verifican empíricamente si la barrera, la detección y la respuesta funcionan ante un intento real.",
+          "Entregable final del análisis: un informe documentado y priorizado de las debilidades de control, listo para alimentar el cálculo del riesgo. No es un plan de compras ni una matriz de riesgo ya cerrada.",
+          "Función metodológica del cruce con el análisis de amenazas: determinar qué brechas pueden explotar amenazas reales sobre los activos caracterizados. Ese cruce es lo que produce el riesgo inherente del sitio."
+        ]
+      },
+      {
+        titulo: "7. Vulnerabilidad Residual y Relación con las Contramedidas",
+        puntos: [
+          "Vulnerabilidad residual: la que permanece después de implementar las contramedidas, porque ningún sistema elimina el riesgo por completo.",
+          "Por qué reconocerla importa: informa a la gerencia de que no existe seguridad absoluta, permite planificar controles compensatorios y deja constancia de la exposición que la organización acepta de forma consciente.",
+          "Relación contramedida-vulnerabilidad: es de reducción, no de eliminación. El objetivo no es llegar a cero vulnerabilidades — imposible y económicamente inviable — sino mantener el riesgo residual en niveles aceptables.",
+          "Clasificación correcta de un hallazgo: unas credenciales activas conocidas por exempleados son una vulnerabilidad operacional de criticidad alta, porque el procedimiento de baja no se ejecuta y la brecha se combina con una amenaza interna concreta. No es una vulnerabilidad de diseño ni de nivel bajo.",
+          "Vulnerabilidad temporal: ventanas de tiempo en que los controles se debilitan, como los cambios de turno o los fines de semana. Son brechas transitorias que el recorrido en horario de oficina no revela.",
+          "Vulnerabilidad procedimental: existe cuando la política está escrita pero no se ejecuta. Un procedimiento que no se aplica no ofrece protección real ante un acceso no autorizado."
+        ]
       }
     ]
   },
@@ -482,8 +595,67 @@ const HANDBOOK_TEORIA = {
           "Expectativa de Pérdida Única (SLE - Single Loss Expectancy): Costo financiero directo de un único evento disruptivo.",
           "Tasa Anual de Ocurrencia (ARO - Annualized Rate of Occurrence): Estimación estadística de cuántas veces ocurre el evento en un año.",
           "Expectativa de Pérdida Anual (ALE = SLE × ARO): Métrica financiera clave para justificar presupuestos ante el directorio.",
-          "Matrices Cualitativas (3x3 o 5x5): Herramientas basadas en escalas ancladas para evaluar escenarios complejos donde no existen datos estadísticos históricos."
-        ] 
+          "Matrices Cualitativas (3x3 o 5x5): Herramientas basadas en escalas ancladas para evaluar escenarios complejos donde no existen datos estadísticos históricos.",
+          "Criterio de elección entre enfoques: el cuantitativo aporta objetividad y permite comparar con cifras, pero exige datos históricos confiables. El cualitativo es el recomendado cuando esos datos no existen, que es la situación habitual en seguridad física.",
+          "Pérdida máxima probable (MLE): estimación del peor impacto financiero razonable de un único evento bajo condiciones normales. Dimensiona la exposición máxima, no la esperada.",
+          "Composición del costo total de una pérdida: costo del activo perdido, costo del sustituto temporal, costo de reposición y costo relacionado o consecuente. Este último es el efecto indirecto sobre otras actividades, como pagar horas extra para no atrasar la producción, y se confunde a menudo con el sustituto temporal.",
+          "Cálculo del costo neto con seguro: al costo total de la pérdida se le resta la indemnización recibida menos la prima pagada. Los errores frecuentes son restar solo la indemnización u olvidar que la prima suma al costo."
+        ]
+      },
+      {
+        titulo: "3. Consequence Analysis: Medir el Impacto",
+        puntos: [
+          "Consequence Analysis: evalúa qué ocurriría si la amenaza se materializara — impacto sobre los activos, la operación, las personas y la reputación. Es la pieza que convierte un escenario en una cifra comparable.",
+          "Impactos tangibles e intangibles: el análisis debe incluir tanto la pérdida financiera y material como la reputación, la moral del personal y la confianza del cliente. Un daño severo a la imagen puede costar más a largo plazo que la pérdida física.",
+          "Error frecuente al definir la severidad: considerar solo el daño material e ignorar los efectos secundarios — multas, pérdida de clientes, daño reputacional.",
+          "Consecuencia catastrófica: aquella cuyo impacto es irreversible o de muy larga recuperación, como pérdida de vidas, quiebra o daño permanente. No se define por superar un umbral presupuestal.",
+          "Construcción de la tabla de consecuencias: se recomiendan entre cuatro y ocho criterios, preferentemente cuantitativos, porque son más difíciles de manipular y sesgan menos el resultado. Más criterios vuelven la tabla inmanejable.",
+          "Efectos en cascada sobre la cadena de suministro: un incidente en un punto crítico puede paralizar a proveedores y multiplicar el impacto mucho más allá de la instalación afectada.",
+          "Velocidad de impacto (velocity of impact): mide qué tan rápido el evento se convierte en crisis, y es lo que permite dimensionar los tiempos de reacción.",
+          "Análisis de impacto en el negocio (BIA): herramienta complementaria que aporta el tiempo máximo de interrupción aceptable de cada proceso y traduce la criticidad del activo a términos temporales.",
+          "Capacidad de resiliencia: una organización que absorbe el impacto y recupera sus operaciones críticas reduce la consecuencia final del mismo evento."
+        ]
+      },
+      {
+        titulo: "4. La Matriz de Riesgo y la Priorización",
+        puntos: [
+          "Matriz de probabilidad versus impacto: cruza ambas dimensiones para ubicar cada riesgo en un nivel y permitir su comparación con criterio uniforme.",
+          "Regla de la consecuencia dominante: cuando la consecuencia es catastrófica, el riesgo se eleva con independencia de que la probabilidad sea baja. Los factores no se promedian.",
+          "Matriz de criticidad: ordena los riesgos para decidir cuáles requieren tratamiento inmediato y cuáles pueden aceptarse, y es el insumo directo del análisis de contramedidas.",
+          "Resultado de la matriz bien aplicada: un mapa de calor que muestra la distribución del riesgo y hace evidente dónde concentrar el presupuesto.",
+          "Escenario de riesgo: descripción concreta de cómo un agente explota una vulnerabilidad sobre un activo determinado. Sin escenario, la evaluación se queda en categorías abstractas que no se pueden tratar.",
+          "Escenarios de peor caso: dimensionan la exposición máxima y prueban si los controles actuales contendrían un ataque más severo que el previsto.",
+          "Interdependencia de riesgos: muestra cómo la falla de un sistema o activo puede desencadenar efectos en cadena sobre otros servicios, un punto ciego habitual cuando los riesgos se evalúan de forma aislada.",
+          "Error crítico de evaluar los riesgos por separado: ignora las dependencias entre ellos y subestima el impacto agregado de un evento único.",
+          "Enfoque inductivo frente a deductivo: el inductivo identifica riesgos de abajo hacia arriba y su lista de partida puede quedar incompleta; el deductivo parte del evento indeseado y lo descompone mediante árboles de fallas."
+        ]
+      },
+      {
+        titulo: "5. Tratamiento del Riesgo y Criterios de Aceptación",
+        puntos: [
+          "Las cuatro opciones de tratamiento: Evitar, eliminando la actividad que genera el riesgo; Mitigar, reduciendo probabilidad o consecuencia con contramedidas; Transferir, pasándolo a un tercero mediante seguros o contratos; y Aceptar, reconociéndolo de forma formal sin aplicar controles adicionales.",
+          "Qué transfiere y qué no transfiere un seguro: la transferencia traslada el impacto financiero a un tercero, pero no reduce la probabilidad del evento ni exime de la responsabilidad legal ni reputacional.",
+          "Cuándo es apropiado aceptar un riesgo: cuando el costo de las contramedidas disponibles supera el valor del activo o el impacto esperado del riesgo. Es una decisión económica racional, no una omisión.",
+          "Apetito y tolerancia al riesgo: el apetito, definido por la alta dirección, fija el nivel de riesgo admisible y determina hasta dónde se invierte en contramedidas. La tolerancia marca el margen de variación aceptable en la operación concreta.",
+          "Criterios de aceptación transparentes y aprobados: evitan que cada área decida con su propia vara y permiten auditar por qué un riesgo quedó sin tratar.",
+          "Riesgo inherente frente a riesgo residual: el inherente es la exposición sin salvaguardas; el residual es el que permanece tras aplicar las contramedidas. Ninguna contramedida lleva el residual a cero.",
+          "Documentación del riesgo residual en el informe final: informa a la dirección de la exposición remanente para que su aceptación sea consciente e informada.",
+          "Consecuencia de no reevaluar el riesgo residual: el programa opera con una foto vencida y asume protegido lo que ya dejó de estarlo.",
+          "Rol de la alta gerencia al cierre: revisar resultados, aprobar el tratamiento y autorizar el presupuesto para ejecutarlo. La decisión de aceptar es suya, no del área de seguridad."
+        ]
+      },
+      {
+        titulo: "6. Calidad del Proceso y Trampas del Examen",
+        puntos: [
+          "Evaluación frente a gestión del riesgo: la evaluación responde qué puede salir mal, con qué probabilidad y con qué consecuencias. La gestión agrega qué opciones existen, cuánto cuestan, qué beneficios traen y cómo las decisiones de hoy condicionan las de mañana.",
+          "Carácter iterativo y continuo: el Risk Analysis se actualiza ante cambios significativos — nuevas instalaciones, cambios de proceso, variaciones del entorno de amenazas — y no solo en el ciclo anual.",
+          "Enfoque multidisciplinario: la participación de logística, recursos humanos, tecnología y operaciones aporta vulnerabilidades y dependencias que el área de seguridad no ve desde su propia perspectiva. Excluirlas produce evaluaciones sesgadas.",
+          "Peligro de los datos subjetivos no contrastados: distorsionan la prioridad y llevan a gastar en riesgos menores mientras se deja sin defensa lo verdaderamente peligroso.",
+          "Documentación de asunciones y limitaciones: deja claras las premisas bajo las que se calculó el riesgo y hace interpretable el resultado en auditorías posteriores.",
+          "Normalización de la desviación: fenómeno por el cual conductas riesgosas repetidas sin consecuencia visible terminan aceptándose como normales. Es un riesgo operacional en sí mismo y por eso la reevaluación periódica es obligatoria.",
+          "Lecciones aprendidas de incidentes pasados: omitirlas perpetúa fallas que ya demostraron ser explotables.",
+          "Output final del Risk Analysis: una matriz de riesgo priorizada con todos los riesgos clasificados, que sirve de base al análisis de contramedidas y a la decisión de inversión. No es el plan de acción ni el presupuesto, que vienen después."
+        ]
       }
     ]
   },
@@ -503,8 +675,81 @@ const HANDBOOK_TEORIA = {
           "Disuasión (Deterrence): Elementos psicológicos, cartelería e iluminación para desalentar el ataque antes de su inicio.",
           "Detección (Detection): Sensores perimetrales y sistemas CCTV para alertar al centro de control sobre la intrusión en tiempo real.",
           "Retardo (Delay): Barreras físicas, rejas, puertas reforzadas y esclusas diseñadas para frenar físicamente el avance del intruso.",
-          "Respuesta (Response): Acciones coordinadas de la fuerza de reacción para interceptar al agresor antes de que vulnere el activo."
-        ] 
+          "Respuesta (Response): Acciones coordinadas de la fuerza de reacción para interceptar al agresor antes de que vulnere el activo.",
+          "Recuperación (Recover): quinta función del modelo completo Deter-Detect-Delay-Respond-Recover. Restablece las operaciones tras el evento y cierra el ciclo; omitirla deja el diseño sin previsión para el día después del incidente."
+        ]
+      },
+      {
+        titulo: "3. Qué es y Qué no es el Análisis de Contramedidas",
+        puntos: [
+          "Propósito del Countermeasure Analysis: responde qué necesitamos y por qué. Es evaluación estratégica basada en el riesgo previamente calculado, no ingeniería de detalle.",
+          "Diferencia con el diseño del sistema: el diseño responde cómo lo implementamos y pertenece al dominio de aplicación. Un profesional que salta directo al diseño elige equipos antes de saber qué riesgo está tratando.",
+          "Relación con el análisis de riesgo: el análisis de contramedidas toma como insumo la matriz de riesgo priorizada. Sin riesgo cuantificado no hay criterio para dimensionar la contramedida.",
+          "Output esperado: un plan de implementación con qué contramedidas se recomiendan, en qué orden de prioridad, con qué costo estimado, qué reducción de riesgo logran y cuál es el riesgo residual esperado tras aplicarlas.",
+          "Cierre formal del análisis: concluye cuando la gerencia decide sobre las recomendaciones, no cuando el profesional termina de redactarlas.",
+          "Efectividad de una contramedida: mide qué tan bien cumple su objetivo de protección frente a la amenaza modelada, no su sofisticación técnica ni su costo."
+        ]
+      },
+      {
+        titulo: "4. Taxonomías de Contramedidas",
+        puntos: [
+          "Por momento de actuación: preventivas, que evitan el incidente; detectivas, que lo identifican mientras ocurre; correctivas, que restauran la situación después.",
+          "Disuasivas frente a preventivas: las disuasivas actúan sobre la percepción y la intención del adversario — señalización, patrullaje visible, iluminación; las preventivas bloquean su capacidad material de actuar.",
+          "Activas frente a pasivas: las activas exigen intervención humana o de sistemas en tiempo real; las pasivas resisten sin necesidad de operar, como un muro o una puerta reforzada.",
+          "Por naturaleza: físicas (barreras, cerraduras), electrónicas (sensores, CCTV, control de accesos) y administrativas (políticas, procedimientos, capacitación). Las tres se complementan: un control electrónico sin procedimiento que lo gobierne es una inversión incompleta.",
+          "Contramedida compensatoria: se aplica cuando la solución ideal no es factible por costo o por restricciones de diseño, y aporta un nivel de protección equivalente o suficiente. Si no puede instalarse una barrera física, aumentar la frecuencia de patrullaje en ese punto cumple esa función.",
+          "Mitigación frente a eliminación: la mitigación reduce la severidad del riesgo mediante controles adicionales; no lo suprime. Confundirlas lleva a dar por cerrado un riesgo que sigue vivo."
+        ]
+      },
+      {
+        titulo: "5. Criterios Económicos de Selección",
+        puntos: [
+          "Principio de proporcionalidad: la inversión en contramedidas debe guardar proporción con el nivel de riesgo que mitiga. Es el criterio que evita tanto la sobreinversión como la desprotección.",
+          "Costo-efectividad y costo-beneficio: se evalúa cada opción por su efectividad y su costo total, y se consideran combinaciones cuando ofrecen mejor relación que cualquier alternativa aislada.",
+          "Costo total de propiedad (TCO): además del precio de compra, incluye mantenimiento, licencias, actualizaciones, energía y soporte durante toda la vida útil del equipo. Comparar solo precios de compra distorsiona la decisión.",
+          "Vida útil y obsolescencia: un equipo barato con ciclo de vida corto o sin soporte del fabricante resulta más caro en el horizonte del programa.",
+          "Disponibilidad de repuestos y soporte técnico local: condiciona el tiempo de reposición ante una falla y, por tanto, la disponibilidad real de la protección.",
+          "Dependencia de un único proveedor (vendor lock-in): ata a la organización a un fabricante para repuestos, licencias y ampliaciones, encareciendo todo el ciclo y reduciendo su capacidad de negociación.",
+          "Presupuesto limitado: se prioriza la mitigación de los riesgos de mayor criticidad, no la compra de la tecnología más visible ni el gasto repartido por igual entre áreas.",
+          "Cuándo recomendar NO implementar: cuando el análisis concluye que el costo supera el impacto esperado del riesgo, o cuando la contramedida generaría disrupciones operacionales que crean riesgos mayores que los que mitiga. Recomendar no hacer algo también es un resultado válido del análisis."
+        ]
+      },
+      {
+        titulo: "6. Factibilidad Operativa, Cultural y Legal",
+        puntos: [
+          "Factibilidad operativa y cultural: una contramedida técnicamente impecable fracasa si el personal no sabe usarla, no se adapta a los procedimientos o la rechaza. Se evalúa antes de comprar, no después de instalar.",
+          "Aceptabilidad operacional y ergonomía: un control incómodo o lento termina siendo evadido por los propios usuarios, que crean atajos y anulan la protección.",
+          "Capacitación requerida: se analiza la complejidad del equipo y el tiempo, los recursos y el costo de entrenar a operadores y administradores. Forma parte del costo de la contramedida, no es un añadido posterior.",
+          "Restricciones arquitectónicas y legales: patrimonio edificado, normas de construcción, servidumbres y límites normativos acotan lo que puede instalarse con independencia del presupuesto disponible.",
+          "Impacto sobre la privacidad individual: toda contramedida que capte datos de personas debe revisarse contra el marco de protección de datos antes de proponerse, y no después de que un trabajador reclame.",
+          "Impacto ambiental y estético: una barrera que degrada la fachada o el entorno puede ser rechazada por la autoridad o por la propia organización, por efectiva que sea."
+        ]
+      },
+      {
+        titulo: "7. Efectos Adversos y Robustez Técnica",
+        puntos: [
+          "Precedencia absoluta de la vida humana: la contramedida nunca puede comprometer la seguridad de las personas. Un control de acceso que no se libera automáticamente ante una alarma de incendio puede causar muertes durante una evacuación. Es el riesgo secundario más crítico del análisis.",
+          "Compatibilidad con los planes de emergencia y evacuación: torniquetes, portones y esclusas se analizan contra las rutas de salida antes de su instalación.",
+          "Consecuencias no intencionadas sobre la operación: un control excesivo frena la productividad legítima, entorpece procesos y genera resistencia organizacional.",
+          "Vulnerabilidad frente al bypass: evalúa si la barrera puede evadirse sin romperla — saltar un torniquete, escalar una reja, seguir a una persona autorizada.",
+          "Vulnerabilidad a la manipulación o sabotaje (tamper): mide si un intruso o un interno malicioso puede desactivar o alterar el control, y qué resistencia mecánica y lógica opone el equipo.",
+          "Confiabilidad y redundancia: probabilidad de falla del equipo y existencia de sistemas o energía de respaldo que sostengan la protección cuando el principal falla. La redundancia de energía mediante UPS y generador es el caso más frecuente.",
+          "Resistencia al clima y al entorno: grado de protección frente a polvo, agua, temperatura y radiación solar en el punto concreto donde se instalará.",
+          "Falsas alarmas: un índice alto satura a la fuerza de respuesta, genera fatiga de alarma y termina restando credibilidad al sistema completo.",
+          "Ciberseguridad de los dispositivos físicos e interoperabilidad: cámaras, controladores y paneles son equipos de red. Deben integrarse de forma centralizada con la plataforma existente y no convertirse en el eslabón más débil de la red corporativa."
+        ]
+      },
+      {
+        titulo: "8. Validación, Decisión y Documentación",
+        puntos: [
+          "Prueba de concepto (PoC): verifica el funcionamiento real del equipo en un entorno controlado antes de la compra masiva, y evita adquirir soluciones costosas que no se adaptan a la operación.",
+          "Evaluación posterior a la implementación (post-implementation review) y métricas de desempeño: confirman que la contramedida está logrando la reducción de riesgo prometida y no solo que quedó instalada.",
+          "Procedimientos operativos estándar asociados: toda contramedida nueva requiere documentar cómo se opera, se mantiene y se responde ante su activación, de forma uniforme entre turnos.",
+          "Plan de mantenimiento preventivo y correctivo: sin él, la contramedida se degrada en silencio — sensores sin sensibilidad, baterías agotadas, lentes sucios — hasta fallar cuando se la necesita.",
+          "Rol del profesional de seguridad en la decisión final: presenta opciones con su análisis de efectividad y costo, y deja la decisión a la gerencia como propietaria del riesgo. No decide unilateralmente ni limita sus recomendaciones a lo que ya cabe en el presupuesto aprobado.",
+          "Contramedidas rechazadas por la gerencia: se documentan en el informe como recomendación no implementada, con el riesgo residual que implica y la fecha de la decisión. Protege a la organización y al propio profesional.",
+          "Resultado final del análisis: una selección justificada y priorizada de controles que deja el riesgo dentro del nivel aceptado por la organización, con el riesgo residual explícito y aceptado de forma consciente."
+        ]
       }
     ]
   },
