@@ -106,7 +106,7 @@ export default function MiniSimulacro() {
     : { label: "Nivel inicial", bg: "rgba(74,163,224,.15)", color: C.d1 };
 
   const waLink = resultado
-    ? `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(`Hola, hice el mini simulacro y saqué ${resultado.aciertos}/10. Quiero información del grupo del 15 de diciembre.`)}`
+    ? `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(`Hola, hice el mini simulacro y saqué ${resultado.aciertos}/10. Quiero información del grupo del 12 de enero.`)}`
     : "#";
 
   // ─── estilos inline ───
@@ -153,7 +153,7 @@ export default function MiniSimulacro() {
           {error && <div style={S.err}>{error}</div>}
           <button style={S.btn} onClick={empezar}>Empezar el simulacro →</button>
           <div style={{ color: C.ink2, fontSize: ".82rem", marginTop: 12 }}>10 preguntas · menos de 10 min · resultado por área</div>
-          <div style={{ color: C.brand, fontSize: ".82rem", fontWeight: 700, marginTop: 8 }}>Grupo del 15 dic. · 10 cupos</div>
+          <div style={{ color: C.brand, fontSize: ".82rem", fontWeight: 700, marginTop: 8 }}>Grupo del 12 ene. · 10 cupos</div>
           <div style={{ color: C.ink3, fontSize: ".78rem", marginTop: 12 }}>🔒 No pedimos datos para empezar</div>
         </div>
       )}
@@ -271,7 +271,7 @@ export default function MiniSimulacro() {
             );
           })}
           <a href={waLink} target="_blank" rel="noreferrer" style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 8, textDecoration: "none", background: "#25D366", color: "#06351c", fontWeight: 700, padding: "15px", borderRadius: 13, marginTop: 8 }}>
-            Escribir por WhatsApp sobre el grupo del 15 de diciembre
+            Escribir por WhatsApp sobre el grupo del 12 de enero
           </a>
           <div style={{ textAlign: "center", marginTop: 16 }}><a href={URL_SECUREPATH} style={{ color: C.ink3, fontSize: ".85rem" }}>Conoce SecurePath →</a></div>
         </div>
