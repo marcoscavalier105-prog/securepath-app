@@ -1447,12 +1447,356 @@ const HANDBOOK_TEORIA = {
       }
     ]
   },
-  14: { subsub: [{ titulo: "Comunicaciones", puntos: ["Redes seguras y radios redundantes."] }] },
-  15: { subsub: [{ titulo: "Integración", puntos: ["Plataformas PSIM y convergencia."] }] },
-  16: { subsub: [{ titulo: "Gestión de Proyectos", puntos: ["Planificación y presupuestos."] }] },
-  17: { subsub: [{ titulo: "Comisionamiento", puntos: ["Pruebas FAT y SAT."] }] },
-  18: { subsub: [{ titulo: "Operación y Mantenimiento", puntos: ["Gestión óptima de centros de control."] }] },
-  19: { subsub: [{ titulo: "Capacitación", puntos: ["Entrenamiento continuo y simulacros."] }] }
+  14: {
+    mapaConceptual: "Macro: La Comunicación como Eslabón del Tiempo de Respuesta ➔ Meso: Centro de Control (CCS) con Canales Múltiples e Independientes ➔ Micro: Latencia, Encriptación, Redundancia Real, Modo Degradado, Notificación Masiva y Alarmas de Coacción.",
+    subsub: [
+      {
+        titulo: "1. La Comunicación dentro de la Ecuación de Respuesta",
+        puntos: [
+          "Tiempo disponible para responder = tiempo de retardo de las barreras − tiempo de detección − tiempo de comunicación − tiempo de desplazamiento. La comunicación es un sumando propio, no un detalle administrativo.",
+          "Latencia: el tiempo de respuesta efectivo depende del ciclo completo — detección, transmisión de la alarma, procesamiento en el centro de control y despacho de la respuesta. Una latencia alta en cualquier tramo consume el retardo que las barreras compraron.",
+          "Requerimiento de latencia para voz: por debajo de 150 ms para que sea inteligible. Más allá aparecen eco y solapamiento, y los interlocutores se pisan justo cuando la precisión importa.",
+          "Requerimiento para datos y video: tolera más latencia que la voz, pero exige ancho de banda sostenido y pérdida de paquetes baja para que la imagen sea utilizable.",
+          "Consecuencia práctica: una red que cursa video y voz de seguridad necesita priorización de tráfico, no solo capacidad total."
+        ]
+      },
+      {
+        titulo: "2. El Centro de Control (CCS) y su Operador",
+        puntos: [
+          "Función del operador del CCS: recibe la información de todos los sistemas — IDS, control de accesos, CCTV —, verifica si el evento es real o falsa alarma, decide la respuesta inicial, despacha al personal y escala según el protocolo.",
+          "Canales que el CCS debe tener: radio bidireccional para comunicación táctica con el personal en campo, telefonía fija y móvil, megafonía de emergencia, enlace con la central de monitoreo y un canal de respaldo independiente de la red principal.",
+          "Grabación de comunicaciones: las transmisiones de radio y teléfono del CCS son evidencia de cómo se gestionó el evento, qué instrucciones se dieron y en qué momento. Tienen valor forense y sirven para la revisión posterior del desempeño.",
+          "Documentación mínima del CCS: directorio de contactos de emergencia actualizado — un directorio vencido es inútil en una emergencia —, procedimientos operativos por tipo de evento, planos de la instalación, listas de notificación y bitácora de turno.",
+          "Protección física del CCS: debe estar en área protegida y no accesible al público, porque quien controla el centro controla la instalación. Su compromiso equivale a perder el sistema completo."
+        ]
+      },
+      {
+        titulo: "3. Seguridad de las Comunicaciones",
+        puntos: [
+          "Encriptación de radio: evita que un adversario con un escáner conozca las posiciones, los turnos y la respuesta en curso. La interceptación de radio analógica es trivial.",
+          "Códigos de radio o lenguaje operativo: cumplen función de seguridad operacional — si la transmisión es interceptada, el adversario no entiende el estado del sitio — y además estandarizan el mensaje y acortan la transmisión.",
+          "Requisitos de un sistema de radio de seguridad más allá del alcance: encriptación, canales dedicados, identificación de unidad, supervisión del enlace y prioridad de emergencia.",
+          "Sistema convencional frente a troncalizado: en el convencional cada grupo de usuarios ocupa un canal fijo, que puede saturarse mientras otros quedan ociosos; el troncalizado asigna dinámicamente los canales disponibles entre todos los grupos, lo que importa en instalaciones grandes con muchos equipos simultáneos.",
+          "Intercomunicación (intercom): componente del control de accesos que permite identificar y autorizar a un visitante en el punto de acceso sin que el guardia abandone su posición ni se exponga."
+        ]
+      },
+      {
+        titulo: "4. Redundancia, Energía y Modo Degradado",
+        puntos: [
+          "Redundancia real exige independencia, no duplicación: dos radios del mismo sistema no protegen nada si falla la torre. La redundancia efectiva usa tecnologías distintas con infraestructura distinta — radio, telefonía celular, enlace satelital, línea dedicada.",
+          "Energía de respaldo: los cortes de energía ocurren con frecuencia durante las emergencias mismas — incendio, sabotaje de la infraestructura eléctrica, desastre natural — es decir, justo cuando la comunicación es indispensable. Por eso los sistemas de comunicación críticos llevan respaldo propio dimensionado en horas, no en minutos.",
+          "Comunicación en modo degradado: planificar qué hace el CCS si cae la radio, si cae la telefonía, si cae el enlace satelital. Reconoce que ningún sistema es totalmente confiable y define el procedimiento alterno por escrito, antes de necesitarlo.",
+          "Prueba del modo degradado: se verifica en simulacro desconectando deliberadamente el canal principal, no suponiendo que el alterno funcionará."
+        ]
+      },
+      {
+        titulo: "5. Notificación: Megafonía, MNS y Protocolos",
+        puntos: [
+          "Megafonía de emergencia (PA): permite emitir instrucciones simultáneas a toda la instalación — evacuación, confinamiento, instrucciones específicas — y es un componente de respuesta, no de confort.",
+          "Sistemas de notificación masiva (MNS): evolución del PA. Distribuyen el mensaje por múltiples canales a la vez — altavoces, mensajes de texto, correo, pantallas, aplicación móvil — porque ningún canal único alcanza a toda la población en todo momento.",
+          "Protocolo de notificación a la gerencia en emergencia activa: rige el principio de que la información temprana incompleta vale más que la tardía completa. La primera notificación es breve — qué ocurre, dónde, qué se está haciendo — y se actualiza después.",
+          "Protocolo de confinamiento (lockdown): debe estar predefinido y practicado — qué se comunica, a quién primero empezando por el personal en zonas de mayor riesgo, por qué canal y qué se espera que haga cada grupo.",
+          "Comunicación con servicios externos: no basta tener el número de la policía o los bomberos. Se requiere contactos directos y no centralitas generales, protocolos acordados previamente, información del sitio entregada por anticipado y ejercicios conjuntos.",
+          "Botones de pánico y alarmas de coacción: deben ser silenciosos para que el agresor no sepa que se activaron, transmitir la ubicación del dispositivo y generar una respuesta definida, no solo una luz en un tablero."
+        ]
+      }
+    ]
+  },
+  15: {
+    mapaConceptual: "Macro: Integración como Coordinación entre Sistemas, no como Compatibilidad Técnica ➔ Meso: Situational Awareness vía SOC/PSIM + Diseño Abierto ➔ Micro: ONVIF/OSDP, SPOF, Ciberseguridad del PPS, Gestión de Versiones y Testing de Integración.",
+    subsub: [
+      {
+        titulo: "1. Qué Significa Integrar",
+        puntos: [
+          "Integración no es que los sistemas sean compatibles: es que se comuniquen entre sí y actúen de forma coordinada. Si el IDS detecta intrusión en el sector norte, el sistema debe orientar la cámara de esa zona, mostrar el video al operador, registrar el evento y notificar a la respuesta sin intervención manual.",
+          "Interoperabilidad: capacidad de que componentes de distintos fabricantes funcionen juntos mediante protocolos comunes. Permite elegir el mejor componente de cada categoría en lugar de aceptar el catálogo completo de un proveedor.",
+          "Caso de mayor valor, control de accesos con CCTV: cuando el control de accesos registra un evento relevante —intento denegado, acceso fuera de horario, credencial usada en área no autorizada— el sistema asocia automáticamente el video de ese instante y esa puerta, de modo que el operador ve quién fue sin buscar en la grabación.",
+          "Gestión unificada de incidentes: ante un evento, el operador ve el video, verifica quién tiene credencial en esa zona, revisa el historial de accesos y despacha la respuesta desde una sola interfaz, con todo quedando en un registro único.",
+          "Situational awareness: comprensión completa de lo que ocurre en la instalación en tiempo real. Sin integración, el operador tiene pantallas separadas con información fragmentada y debe reconstruir mentalmente el evento, que es precisamente lo que no se puede hacer bien bajo presión."
+        ]
+      },
+      {
+        titulo: "2. SOC y PSIM",
+        puntos: [
+          "Security Operations Center (SOC): centro nervioso de la operación. Integra el monitoreo de CCTV, control de accesos, IDS y comunicaciones, gestiona la respuesta a incidentes y coordina con las fuerzas externas.",
+          "PSIM (Physical Security Information Management): evolución del SOC hacia la integración total. En lugar de que el operador vigile varias pantallas desconectadas, la plataforma correlaciona los eventos de todos los sistemas y presenta un flujo de trabajo guiado por procedimiento.",
+          "Dashboard unificado: muestra el estado de todos los sistemas en código de color, el mapa de la instalación con las zonas en alarma, los eventos activos y su estado de atención, y los indicadores operativos del turno.",
+          "SOC centralizado frente a distribuido: el centralizado concentra experiencia, permite correlacionar eventos entre sedes y es más eficiente en costo de personal; pero si es comprometido física o lógicamente, se pierde la visibilidad de todo. El distribuido resiste mejor pero fragmenta la información y multiplica el costo.",
+          "Criterio de decisión: no hay una respuesta única; depende del tamaño de la operación, la dispersión geográfica, la criticidad de los activos y la capacidad de sostener personal capacitado en cada sitio."
+        ]
+      },
+      {
+        titulo: "3. Diseño Abierto y Protocolos",
+        puntos: [
+          "Principio de diseño abierto: construir sobre estándares abiertos protege la inversión a largo plazo, porque permite agregar equipos de otras marcas, cambiar de proveedor y ampliar el sistema sin rehacerlo.",
+          "ONVIF: estándar que permite integrar cámaras IP de distintos fabricantes en un mismo VMS.",
+          "OSDP: protocolo abierto para la comunicación entre lector y controladora en control de accesos, que además admite cifrado del canal, a diferencia del Wiegand tradicional.",
+          "APIs REST: permiten que las plataformas intercambien eventos y comandos con sistemas de terceros, incluidos los de gestión de personal o de tickets.",
+          "Vendor lock-in: riesgo central de los protocolos propietarios. Si el CCTV solo se integra con el control de accesos del mismo fabricante, la organización pierde poder de negociación, queda expuesta a su hoja de ruta y paga cada ampliación al precio que ese proveedor fije.",
+          "Sistemas heredados (legacy): la falta de APIs modernas obliga a adaptadores o middleware costosos, los protocolos antiguos pueden no ser compatibles, el soporte del fabricante puede haber terminado y a veces el reemplazo resulta más barato que la integración."
+        ]
+      },
+      {
+        titulo: "4. Puntos Únicos de Falla y Continuidad",
+        puntos: [
+          "Punto único de falla (SPOF): si el servidor del VMS es único y falla, cae todo el CCTV; si un solo switch conecta todos los dispositivos de seguridad, su caída deja ciego al sistema completo. La integración concentra funciones y por eso concentra riesgo.",
+          "Tratamiento del SPOF: servidores redundantes, rutas de red alternas, alimentación eléctrica respaldada y capacidad de que los subsistemas operen de forma autónoma cuando la plataforma central no responde.",
+          "Plan de continuidad de seguridad: define cómo mantener la protección durante situaciones anormales — qué pasa con el monitoreo si el CCTV entra en mantenimiento, qué se hace si el control de accesos falla y las puertas quedan liberadas, quién cubre manualmente los puntos críticos.",
+          "Medidas compensatorias: cuando un subsistema está fuera de servicio, se refuerza con personal, con rondas adicionales o con controles mecánicos mientras dura la indisponibilidad, y eso se documenta.",
+          "Gestión de versiones: la actualización de firmware de un componente puede romper la compatibilidad con otros del sistema integrado. Por eso las actualizaciones se prueban en ambiente controlado, se programan en ventana autorizada y se mantiene un registro de versiones compatibles con la posibilidad de revertir."
+        ]
+      },
+      {
+        titulo: "5. Convergencia Física-Cibernética",
+        puntos: [
+          "La convergencia responde a la amenaza real: un atacante puede vulnerar físicamente un edificio para insertar un dispositivo en la red, o vulnerar la red para desactivar el control de accesos y abrir las puertas. Los dos dominios se atacan entre sí.",
+          "Los sistemas de seguridad física modernos son activos cibernéticos: cámaras IP, control de accesos en red e IDS conectado tienen sistema operativo, dirección IP y superficie de ataque propia.",
+          "Contraseñas por defecto: las de las cámaras IP son de dominio público. Dejarlas sin cambiar convierte al propio sistema de seguridad en la vía de entrada.",
+          "Medidas mínimas: cambio de credenciales por defecto, segmentación de la red de seguridad respecto de la red corporativa, actualización de firmware, desactivación de servicios innecesarios y cifrado del tráfico de gestión.",
+          "Implicación organizacional: la seguridad física y la seguridad de la información dejan de ser áreas independientes y necesitan criterios, inventario y respuesta a incidentes compartidos."
+        ]
+      },
+      {
+        titulo: "6. Testing de Integración",
+        puntos: [
+          "El testing de integración va más allá de probar cada componente: verifica que el sistema completo se comporte como fue diseñado.",
+          "Un sitio donde el IDS detecta bien, el CCTV graba bien y el control de accesos funciona bien puede fallar igualmente si la alarma del IDS no dispara la cámara correcta o si el evento no llega al operador.",
+          "Qué se prueba: los escenarios de evento de punta a punta, el tiempo desde la detección hasta la presentación al operador, el comportamiento ante falla de un componente y la correcta escalada cuando nadie confirma la alarma.",
+          "Se documenta cada escenario con el resultado esperado y el obtenido, porque la prueba sin registro no sirve para la aceptación ni para la auditoría posterior.",
+          "El testing de integración se repite tras cada cambio relevante de versión o de topología, no solo en la puesta en marcha."
+        ]
+      }
+    ]
+  },
+  16: {
+    mapaConceptual: "Macro: Triple Restricción (Alcance, Tiempo, Costo) ➔ Meso: Ciclo de Vida del Proyecto (Iniciación, Planificación, Ejecución, Monitoreo y Control, Cierre) ➔ Micro: Owner's Requirements, WBS, Camino Crítico, Contingencia, CAPEX/OPEX y Dossier de Cierre.",
+    subsub: [
+      {
+        titulo: "1. Ciclo de Vida y Triple Restricción",
+        puntos: [
+          "Fases del ciclo de vida, alineadas con el marco de gestión de proyectos: Iniciación, donde se define y autoriza formalmente el proyecto; Planificación, donde se fijan alcance, cronograma, presupuesto y riesgos; Ejecución; Monitoreo y Control; y Cierre.",
+          "Triple restricción o triángulo de hierro: alcance —qué se entrega—, tiempo —cuándo— y costo —cuánto—. Son interdependientes: ampliar el alcance sin mover tiempo ni costo degrada inevitablemente la calidad.",
+          "Rol del profesional de seguridad: puede actuar como gerente del proyecto, asumiendo responsabilidad integral por costo, tiempo, calidad y alcance, o como especialista técnico que define requerimientos y valida entregables. El contexto decide cuál, pero los dos roles no se confunden.",
+          "Owner's requirements: punto de partida de cualquier proyecto. Documentan qué debe lograr el sistema —no cómo lograrlo—, las limitaciones de presupuesto, estética y operación continua, y los criterios con los que el propietario dará por bueno el resultado.",
+          "Plan de proyecto frente a cronograma: el cronograma es solo un componente. El plan integra alcance, cronograma, presupuesto, gestión de riesgos del proyecto, plan de calidad, plan de comunicaciones y criterios de aceptación."
+        ]
+      },
+      {
+        titulo: "2. Alcance, WBS y Cronograma",
+        puntos: [
+          "Alcance del proyecto: define qué incluye y, con igual importancia, qué no incluye — sistemas a instalar, áreas a cubrir, integraciones, documentación a entregar y capacitación comprendida.",
+          "Scope creep: una de las principales causas de fracaso. El cliente pide 'de paso' cámaras adicionales o cambiar la tecnología de lectores sin presupuesto ni plazo extra. Se controla con un procedimiento formal de control de cambios, no negándose a todo.",
+          "Estructura de desglose del trabajo (WBS): descompone el proyecto en entregables y cada entregable en actividades concretas — Sistema de CCTV → Cableado → Tendido de bandeja → Certificación de puntos. Lo que no está en la WBS no está presupuestado ni programado.",
+          "Método del camino crítico (CPM): identifica la secuencia de actividades que determina la duración total. Si el tendido de cableado es la actividad más larga y todo depende de ella, cualquier retraso en esa actividad retrasa el proyecto completo, mientras que el retraso de una actividad con holgura no lo hace.",
+          "Hitos (milestones): puntos de verificación de avance sin duración propia — diseño aprobado, cableado completo, integración funcional, pruebas de aceptación aprobadas. Sirven para decidir si se continúa, no para medir esfuerzo."
+        ]
+      },
+      {
+        titulo: "3. Presupuesto, Contingencia y Contratos",
+        puntos: [
+          "CAPEX frente a OPEX: el gasto de capital —instalación del CCTV, servidores, cableado— es inversión que se deprecia en el tiempo; el gasto operativo —licencias, mantenimiento, monitoreo, servicio de guardias— se consume en el ejercicio. La distinción determina cómo se aprueba y se registra el gasto, y a menudo quién lo aprueba.",
+          "Presupuesto de contingencia: reserva gestionada activamente, no un colchón oculto. Se calcula como porcentaje del total según la incertidumbre — del orden del 10 % en proyectos bien definidos y hasta el 20 % en proyectos con alta incertidumbre — y su uso se autoriza y documenta.",
+          "Contenido mínimo de un contrato de servicios de seguridad: alcance detallado, acuerdos de nivel de servicio con tiempos de respuesta y disponibilidad, responsabilidades de cada parte, penalidades por incumplimiento, condiciones de pago, vigencia y causales de término.",
+          "Gestión de interesados (stakeholders): los proyectos de seguridad afectan a varios grupos a la vez — recursos humanos por la privacidad del CCTV, tecnología de la información por la carga de red, operaciones por la interrupción, finanzas por el costo. Se identifican temprano, se les consulta y se les informa, porque la oposición tardía de uno solo puede detener el proyecto.",
+          "Escalamiento: sigue umbrales predefinidos — un retraso superior a cierto número de días o un sobrecosto superior a cierto porcentaje obliga a elevar la decisión. Escalar sin umbral es ruido; no escalar por encima del umbral es ocultar."
+        ]
+      },
+      {
+        titulo: "4. Riesgos del Proyecto y Calidad",
+        puntos: [
+          "Gestión de riesgos del proyecto frente a gestión de riesgos de seguridad: la primera evalúa qué puede impedir que el proyecto se complete — incumplimiento del proveedor, indisponibilidad del sitio, cambios regulatorios, incompatibilidad técnica —; la segunda evalúa las amenazas contra los activos. Son procesos distintos y se documentan por separado.",
+          "Gestión de calidad, tres componentes: planificación, donde se define qué significa calidad para este proyecto mediante especificaciones y criterios de aceptación; aseguramiento, que vigila que los procesos se sigan; y control, que verifica los entregables contra el criterio.",
+          "Implementación con operación continua: la instalación no puede dejar sin protección los activos críticos mientras se trabaja. Se resuelve con trabajo por fases, medidas compensatorias temporales, trabajo en horarios de baja actividad y coordinación con operaciones.",
+          "Documentar las medidas compensatorias: durante la transición, la protección provisional es la que responde ante un incidente, de modo que debe quedar formalmente definida y no improvisada."
+        ]
+      },
+      {
+        titulo: "5. Cierre del Proyecto",
+        puntos: [
+          "Dossier de cierre: planos as-built que reflejan cómo quedó realmente instalado el sistema y no el diseño original, manuales de operación y mantenimiento, certificados de garantía, protocolos de prueba firmados, listas de equipos con números de serie, credenciales administrativas y constancias de capacitación.",
+          "Importancia del as-built: es el documento con el que trabajará el mantenimiento durante toda la vida del sistema. Entregar el plano de diseño en su lugar condena a cada técnico futuro a redescubrir la instalación.",
+          "Lecciones aprendidas: documentan qué contribuyó al éxito para replicarlo, qué problemas surgieron y cómo se resolvieron para no repetirlos, y qué estimaciones fallaron para mejorar las siguientes.",
+          "El cierre es formal: el proyecto no termina cuando el sistema enciende, sino cuando el cliente acepta por escrito, recibe el dossier y se liquidan las obligaciones contractuales."
+        ]
+      }
+    ]
+  },
+  17: {
+    mapaConceptual: "Macro: Instalado ≠ Comisionado ➔ Meso: Secuencia FAT → SAT → Pruebas Funcionales y de Desempeño → Comisionamiento de Integración → Aceptación ➔ Micro: Protocolo de Pruebas, Ajuste de Sensibilidad, As-Built, Etiquetado, Garantías y Transferencia.",
+    subsub: [
+      {
+        titulo: "1. Qué es Comisionar",
+        puntos: [
+          "Distinción fundamental: un sistema puede estar físicamente instalado y no estar comisionado — cámaras montadas pero mal apuntadas, detectores instalados pero sin calibrar, integración configurada pero sin probar. Comisionar es demostrar que el sistema hace lo que se le pidió.",
+          "Especificación de desempeño frente a especificación prescriptiva: la de desempeño define el resultado requerido y deja al contratista proponer la mejor solución técnica; la prescriptiva define marca, modelo y método. La primera aprovecha la experiencia del contratista, la segunda da control pero traslada al propietario la responsabilidad del resultado.",
+          "Contrato llave en mano: transfiere al contratista el riesgo de costo y de diseño, porque se compromete a entregar el sistema funcionando según los requerimientos del propietario a precio cerrado, gestionando él las interfaces entre especialidades.",
+          "Revisión previa a la instalación: antes de que el contratista empiece se verifican los planos aprobados, las especificaciones técnicas, el protocolo de pruebas acordado, el cronograma y las fichas de los equipos que llegaron a obra.",
+          "Impacto de una instalación deficiente de cableado: un empalme incorrecto puede funcionar el día de la entrega y fallar meses después por corrosión, vibración o variación térmica. El cableado es uno de los factores más determinantes de la confiabilidad a largo plazo y de los más difíciles de corregir después."
+        ]
+      },
+      {
+        titulo: "2. FAT y SAT",
+        puntos: [
+          "FAT (Factory Acceptance Test): se ejecuta en las instalaciones del fabricante o del integrador y verifica que el sistema está correctamente configurado antes del envío, evitando retrabajo costoso en el sitio.",
+          "SAT (Site Acceptance Test): se ejecuta en la instalación real, con el sistema montado y conectado, y verifica el desempeño en las condiciones del sitio — ruido, iluminación, clima, interferencias.",
+          "Por qué ambos: el FAT ahorra tiempo y dinero en proyectos complejos, pero no sustituye al SAT, porque las condiciones del laboratorio no reproducen el entorno donde el sistema debe operar.",
+          "Protocolo de pruebas: es el contrato técnico de la verificación. Define cada prueba, el procedimiento para ejecutarla, el resultado esperado como criterio de éxito y quién firma la aprobación. Sin protocolo previo, cada parte interpreta el resultado a su favor."
+        ]
+      },
+      {
+        titulo: "3. Pruebas Funcionales, de Desempeño y de Penetración",
+        puntos: [
+          "Prueba funcional: verifica que el elemento hace lo que debe. Un sensor que detecta la intrusión funciona.",
+          "Prueba de desempeño: verifica que lo hace dentro del parámetro requerido. Un sensor que detecta en 45 segundos funciona, pero incumple si el requerimiento era detectar en menos de 10. Esta es la diferencia que separa un comisionamiento serio de una verificación de encendido.",
+          "Verificación de cobertura de video: física y documentada — se ubica una persona en cada punto de cobertura definido en el diseño, se captura la imagen y se evalúa si alcanza el nivel requerido de detección, reconocimiento o identificación en ese punto.",
+          "Protocolo de aceptación del control de accesos: cada lector probado individualmente y no por muestreo, verificación tanto del acceso autorizado como del denegado, prueba de anti-passback donde aplique, comportamiento ante falla de energía y registro correcto de cada evento en la bitácora.",
+          "Ajuste de sensibilidad de sensores: paso crítico del comisionamiento. Un PIR puede venir en un rango adecuado para un ambiente estable y generar alarmas constantes en el entorno real, de modo que la calibración se hace en sitio, con las condiciones reales, y se repite en distintos momentos del día.",
+          "Prueba de penetración física: simula escenarios de intrusión reales — escalar la cerca en un sector, forzar una puerta de servicio — y verifica si el sistema detecta, si la alarma llega al centro de control en el tiempo requerido y si la respuesta se despliega como está previsto."
+        ]
+      },
+      {
+        titulo: "4. Comisionamiento de Integración",
+        puntos: [
+          "Es el nivel más complejo de prueba: verifica los flujos de trabajo que involucran varios sistemas a la vez.",
+          "Caso típico: el sensor del IDS funciona, el VMS graba y el control de accesos opera, pero la alarma no dispara la cámara correcta o el evento no llega a la pantalla del operador. Cada componente aprueba su prueba individual y el sistema integrado falla.",
+          "Qué se verifica: la secuencia completa desde el evento hasta la acción del operador, el tiempo total del ciclo, el comportamiento ante la caída de un componente y la escalada automática cuando nadie confirma.",
+          "Se documenta escenario por escenario con el resultado esperado y el obtenido, porque es la evidencia de aceptación y la línea base para futuras actualizaciones."
+        ]
+      },
+      {
+        titulo: "5. Documentación, Etiquetado y Capacitación",
+        puntos: [
+          "Planos as-built: documentan la realidad instalada. Durante la obra siempre hay cambios respecto al diseño — un cable que toma otro recorrido, una cámara reubicada por un obstáculo — y el as-built es lo que permite mantener el sistema años después.",
+          "Etiquetado de componentes: cuando un sensor genere alarmas repetidas dos años más tarde, el técnico debe poder localizarlo físicamente a partir del identificador que muestra el sistema. El etiquetado coherente entre plano, software y campo es lo que hace posible el mantenimiento.",
+          "Capacitación de operadores: parte integral del comisionamiento, no un extra. Un sistema técnicamente perfecto no sirve si el operador no sabe responder a una alarma, extraer una grabación o escalar un evento.",
+          "Contenido mínimo de la capacitación: operación diaria, respuesta por tipo de alarma, extracción de evidencia, uso del modo degradado y procedimientos de escalamiento, con constancia firmada de quienes la recibieron."
+        ]
+      },
+      {
+        titulo: "6. Aceptación, Garantías y Transferencia",
+        puntos: [
+          "Aceptación provisional: permite al cliente comenzar a usar el sistema cuando quedan deficiencias menores, dejando una lista de pendientes con plazo. Da operatividad sin renunciar al reclamo.",
+          "Aceptación definitiva: se otorga cuando la lista de pendientes está cerrada y todas las pruebas están aprobadas. Es la que libera las retenciones contractuales.",
+          "Fin formal del comisionamiento: la aceptación firmada del cliente, que solo procede cuando las pruebas están aprobadas, la documentación entregada, la capacitación realizada y las deficiencias resueltas.",
+          "Período de garantía en dos capas: la garantía de instalación, por la que el contratista responde por su trabajo —cableado, configuración, integración—, y la garantía del fabricante sobre cada equipo. Tienen alcances y plazos distintos y conviene no confundirlas al reclamar.",
+          "Transferencia de responsabilidad: es un proceso formal y documentado, no el momento en que el contratista se retira. Incluye la demostración del sistema funcionando, las pruebas de aceptación formales, la entrega del dossier, la capacitación concluida y la designación de quién asume la operación desde esa fecha."
+        ]
+      }
+    ]
+  },
+  18: {
+    mapaConceptual: "Macro: El Sistema se Degrada desde el Día de la Entrega ➔ Meso: Mantenimiento Preventivo + Operación del CCS + Gestión del Ciclo de Vida ➔ Micro: MTBF, KPIs y Uptime, SMA y SLA, Log de Mantenimiento, Rondas, Retención y Contingencia Operacional.",
+    subsub: [
+      {
+        titulo: "1. Mantenimiento Preventivo y Correctivo",
+        puntos: [
+          "Mantenimiento preventivo: actúa antes de la falla — limpieza de lentes, verificación de baterías de respaldo, prueba de sensores, lubricación de mecanismos, revisión de conexiones. Se programa por calendario o por horas de uso.",
+          "Mantenimiento correctivo: actúa después de la falla, para restaurar el servicio. Siempre existirá, pero un programa cuyo grueso es correctivo indica que el preventivo no se está ejecutando.",
+          "Plan de mantenimiento preventivo: define cada componente y su frecuencia — por ejemplo baterías del panel de alarmas cada seis meses, limpieza de cámaras exteriores según el entorno, prueba integral de sensores según el riesgo del área — junto con el procedimiento, el responsable y el registro.",
+          "Deuda de mantenimiento: cada intervención omitida acumula degradación silenciosa. Una batería no reemplazada en su ciclo fallará durante un corte de energía, es decir, exactamente cuando el sistema debía responder.",
+          "Pruebas periódicas del IDS: se verifican en campo sensor por sensor. Que el panel no muestre alarma de falla no prueba que el sensor detecte — un sensor desalineado o con el lente obstruido reporta estado normal y no detecta nada.",
+          "MTBF (tiempo medio entre fallas): herramienta de planificación. Si una batería tiene un MTBF de unas 50.000 horas, equivalente a unos 5,7 años, el reemplazo se programa antes de ese horizonte en lugar de esperar la falla."
+        ]
+      },
+      {
+        titulo: "2. Operación del Centro de Control",
+        puntos: [
+          "Vigilancia pasiva frente a activa: la pasiva graba sin monitoreo en tiempo real y solo sirve después del hecho, para investigación; la activa monitorea en vivo y permite prevenir e intervenir durante el evento. Ambas tienen lugar, pero no deben confundirse al justificar la inversión.",
+          "Proceso de respuesta a incidentes: alerta recibida en el centro de control → verificación de si es incidente real o falsa alarma → clasificación del nivel de respuesta → despacho y ejecución → notificación y escalamiento → documentación y cierre.",
+          "Rondas de seguridad: capa operacional que complementa a la tecnología. Detectan lo que el sensor no ve — una ventana abierta cuyo contacto magnético falló, una puerta bloqueada con una cuña, material acumulado en una ruta de evacuación — y además generan presencia visible.",
+          "Informe operacional del centro de control: herramienta de comunicación con la gerencia. Documenta los eventos y alarmas del período, cómo respondió el equipo y en qué tiempos, los incidentes relevantes y el estado de disponibilidad de los sistemas.",
+          "Escalada de privilegios operacional: el administrador concede accesos de forma informal para ser servicial, y multiplicado por cientos de solicitudes al año el resultado es acumulación de credenciales sin respaldo documental. Se contiene con solicitud formal, aprobación del responsable del área y recertificación periódica."
+        ]
+      },
+      {
+        titulo: "3. Métricas e Indicadores",
+        puntos: [
+          "Sin métricas el programa se gestiona por intuición y no se puede demostrar su valor ante la dirección.",
+          "Indicadores operacionales útiles: tasa de incidentes, tiempo promedio de respuesta, tasa de falsas alarmas y disponibilidad del sistema.",
+          "Uptime: porcentaje de tiempo en que el sistema está operativo. Un sistema fuera de servicio el 5 % del tiempo tiene ventanas de vulnerabilidad periódicas y predecibles.",
+          "KPIs del programa de mantenimiento: cumplimiento del plan preventivo, tiempo medio de reparación, proporción entre correctivo y preventivo, y recurrencia de fallas por componente.",
+          "Uso de las métricas: identificar tendencias y sustentar decisiones de inversión, no premiar o castigar al personal; una métrica usada como instrumento disciplinario deja de reportarse con honestidad."
+        ]
+      },
+      {
+        titulo: "4. Contratos de Soporte y Gestión de Terceros",
+        puntos: [
+          "Contrato de soporte y mantenimiento: debe definir con precisión el nivel de servicio de respuesta, porque para un sistema de alto riesgo un plazo de 72 horas para reparar puede ser inaceptable.",
+          "Contenido necesario: alcance de lo cubierto y lo excluido, tiempos de respuesta y de resolución, disponibilidad de repuestos, cobertura horaria, escalamiento y penalidades.",
+          "Acceso de contratistas de mantenimiento: es una amenaza interna potencial, porque el técnico conoce el sistema en detalle y accede a componentes críticos. Se gestiona con verificación de antecedentes, acceso acotado al área y al horario del trabajo, acompañamiento en zonas críticas y registro de cada intervención.",
+          "Gestión de actualizaciones de firmware: no toda versión nueva es segura de aplicar de inmediato, porque puede introducir fallas o romper compatibilidades. El proceso correcto es evaluar el cambio, probar en ambiente controlado, programar una ventana autorizada y mantener la posibilidad de revertir.",
+          "Log de mantenimiento: memoria operacional del sistema. Registra fecha, técnico, trabajo realizado, componentes reemplazados y resultado de las pruebas posteriores, lo que permite detectar componentes que fallan de forma recurrente y sustentar reclamos de garantía."
+        ]
+      },
+      {
+        titulo: "5. Ciclo de Vida, Retención y Contingencia",
+        puntos: [
+          "Gestión del ciclo de vida: los sistemas tienen vida útil estimada y una cámara de hace quince años no produce imágenes útiles para identificación aunque siga encendida. La planificación proactiva presupuesta el reemplazo antes de que el equipo sea irrecuperable o quede sin soporte.",
+          "Señales de fin de vida: fin de soporte del fabricante, repuestos descontinuados, incompatibilidad con las versiones actuales del software y costo de mantenimiento creciente frente al de reposición.",
+          "Retención y eliminación de grabaciones: la política de días por área debe implementarse de forma automática en el VMS, con eliminación al vencer el plazo, excepción documentada para material bajo investigación y registro de las eliminaciones.",
+          "Por qué automatizarlo: la eliminación manual produce o bien conservación indefinida, que es un riesgo legal, o bien borrado de material que debía preservarse.",
+          "Plan de contingencia operacional: equivalente del plan de continuidad aplicado al sistema de seguridad. Responde qué se hace si cae el VMS y no hay monitoreo, si falla el control de accesos y las puertas quedan liberadas, o si el centro de control queda inoperativo, definiendo medidas compensatorias y responsables.",
+          "Auditorías operacionales periódicas: verifican que los procedimientos estén documentados y se cumplan en la práctica, que el sistema funcione según lo especificado, que el mantenimiento se ejecute conforme al plan y que los registros estén completos."
+        ]
+      }
+    ]
+  },
+  19: {
+    mapaConceptual: "Macro: Dos Dimensiones (Competencia del Personal de Seguridad + Conciencia de Toda la Organización) ➔ Meso: Modelo Teoría-Demostración-Práctica-Evaluación y Aprendizaje Experiencial ➔ Micro: Inducción, Tabletop, Simulacros, Evaluación de Competencias y Métricas de Resultado.",
+    subsub: [
+      {
+        titulo: "1. Las Dos Dimensiones de la Capacitación",
+        puntos: [
+          "Primera dimensión: desarrollar las competencias del personal de seguridad —guardias, operadores del centro de control, administradores de sistemas— para que ejecuten sus funciones correctamente.",
+          "Segunda dimensión: generar conciencia de seguridad en toda la organización, porque el empleado común es parte del sistema de protección aunque no pertenezca al área.",
+          "Formación (training) frente a educación: la formación produce competencia en tareas específicas y es lo que necesita el personal operativo para ejecutar procedimientos; la educación desarrolla criterio y comprensión conceptual, y es lo que necesita quien debe decidir en situaciones no previstas.",
+          "Inducción general frente a capacitación especializada: la inducción cubre lo que cualquier persona de la organización debe saber — dónde están las salidas, a quién reportar un incidente, qué no hacer; la especializada forma al personal de seguridad en su función concreta.",
+          "Programa de conciencia para empleados generales: debe ser accesible y relevante. No necesitan entender cómo funciona el IDS, pero sí saber que no deben sostener la puerta de acceso a un desconocido, cómo reportar algo inusual y qué hacer ante una evacuación.",
+          "Tipos de capacitación según el momento: inducción para quien se incorpora, capacitación de actualización periódica, capacitación por cambio de sistema o procedimiento y capacitación correctiva tras un incidente."
+        ]
+      },
+      {
+        titulo: "2. Cómo se Enseña: Modelos de Aprendizaje",
+        puntos: [
+          "Modelo combinado recomendado: conocimiento teórico que entrega el marco conceptual y explica por qué se hace así, demostración por el instructor que muestra cómo se hace, práctica supervisada donde el participante ejecuta con corrección inmediata, y evaluación que verifica el resultado.",
+          "Por qué la teoría sola no basta: en una emergencia el razonamiento deliberado es lento, y lo que responde es el procedimiento practicado.",
+          "Aprendizaje experiencial: se apoya en el ciclo de experiencia concreta, reflexión, conceptualización y aplicación. Aplicado a seguridad, el simulacro es la experiencia, el debriefing posterior es la reflexión, la lección documentada es la conceptualización y el procedimiento corregido es la aplicación.",
+          "El debriefing es la parte que más se omite y la que produce el aprendizaje: sin él, el simulacro solo confirma que la gente sabe caminar hacia la salida.",
+          "Comunidades de práctica: organizaciones profesionales, grupos de trabajo y redes de colegas son fuentes de aprendizaje continuo que complementan la capacitación formal, porque transmiten cómo se resolvió un problema real antes de que aparezca en un manual."
+        ]
+      },
+      {
+        titulo: "3. Ejercicios: Tabletop y Simulacros",
+        puntos: [
+          "Ejercicios de mesa (tabletop): el facilitador presenta un escenario —incendio con sospecha de sabotaje, intrusión activa, amenaza de artefacto— y el equipo discute qué haría, paso a paso. Son eficientes porque no interrumpen la operación y revelan vacíos de procedimiento y de coordinación.",
+          "Limitación del tabletop: verifica el conocimiento y la coordinación, no la ejecución bajo estrés. Por eso no sustituye al ejercicio en terreno.",
+          "Simulacros de emergencia efectivos: tienen objetivos específicos de aprendizaje definidos antes del ejercicio, nivel de realismo apropiado al objetivo, observadores designados, medición de tiempos y un debriefing estructurado con acciones correctivas asignadas.",
+          "Qué no es un simulacro efectivo: evacuar el edificio y contar cuánto se tardó, sin objetivos previos ni análisis posterior.",
+          "Capacitación en respuesta a emergencias: requiere ejercicios simulados y no solo teoría, precisamente porque las emergencias son situaciones de alto estrés donde se ejecuta lo entrenado y no lo leído."
+        ]
+      },
+      {
+        titulo: "4. Evaluación y Medición de Efectividad",
+        puntos: [
+          "Evaluación de competencias: cierra la brecha entre 'fue capacitado' y 'puede hacer el trabajo', porque asistir a una sesión no garantiza que el aprendizaje ocurrió. Puede ser teórica mediante prueba de conocimiento, práctica mediante demostración de la tarea, o ambas.",
+          "Medición de la efectividad del programa: se mide por resultados y no por insumos. Las horas dictadas no indican nada; los indicadores útiles son si el personal ejecuta correctamente los procedimientos en evaluación, si los tiempos de respuesta mejoraron, si disminuyeron los errores operacionales y si los hallazgos de auditoría se redujeron.",
+          "Documentación del programa: sirve a la gestión —saber quién está capacitado para qué función y quién requiere actualización—, a la auditoría y al cumplimiento, y a la defensa de la organización si se cuestiona la idoneidad del personal tras un incidente.",
+          "Evaluación posterior al incidente: además de analizar qué falló en lo técnico y en el procedimiento, pregunta si el personal tenía la capacitación necesaria para responder como se esperaba. La respuesta alimenta el programa en lugar de quedarse en el informe.",
+          "Capacitación en sistemas nuevos: es parte integral del proyecto de implementación y no un complemento opcional. Incluirla en la planificación garantiza que esté presupuestada, programada antes de la puesta en servicio y considerada en la aceptación."
+        ]
+      },
+      {
+        titulo: "5. Continuidad y Desarrollo Profesional",
+        puntos: [
+          "Por qué la capacitación debe ser continua: el entorno de amenazas cambia con nuevas tácticas y nuevos perfiles de adversario, los sistemas se actualizan, el personal rota y las habilidades no practicadas se deterioran.",
+          "Actualización proactiva del programa: si el análisis de amenazas detecta un patrón nuevo —por ejemplo más intentos de ingeniería social en recepción—, el contenido se actualiza antes de que el patrón produzca un incidente, no después.",
+          "Plan de desarrollo profesional: conecta las competencias que el programa de seguridad necesita con las que cada persona ya tiene, identificando la brecha y la ruta para cerrarla.",
+          "Certificación profesional: es la validación independiente de competencias ante terceros — demuestra que el profesional posee el conocimiento y la experiencia necesarios y exige educación continua para mantenerse vigente.",
+          "Relación con la organización: un equipo certificado y en formación continua reduce la dependencia de personas concretas y hace sostenible el programa cuando alguien se va."
+        ]
+      }
+    ]
+  }
 };
 
 export default function SecurePathPSP() {
