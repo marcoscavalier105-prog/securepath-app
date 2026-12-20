@@ -336,7 +336,9 @@ const VIDEOS_MAP = {
   1: "https://drive.google.com/file/d/14WZozh0_pmOTxSZHuiZL6Bccm2zS-rlI/preview", 
   2: "https://drive.google.com/file/d/1GZdS9IrlIgZQPwD7FfxELz3IfQM-cnXP/preview", 
   3: "https://drive.google.com/file/d/1UxwSkzAXzwgpXHDWpzvweNvU7nzw8mB_/preview", 
-  4: "https://drive.google.com/file/d/1uRC7eRJrEVZtFGZ_e36aAWwGaL9KbmRm/preview", 
+  4: "https://drive.google.com/file/d/1uRC7eRJrEVZtFGZ_e36aAWwGaL9KbmRm/preview",
+  5: "https://drive.google.com/file/d/1auyouqVIfS96l5HVR-GxTSeHSx1FgDvM/preview",
+  6: "https://drive.google.com/file/d/133m3jn8PP-qCpBdUPoIqcKIWBj4r-0gv/preview",
 };
 
 const ACTIVIDADES_MAP = {
@@ -349,6 +351,8 @@ const VIDEOS_VIEW_MAP = {
   2: "https://drive.google.com/file/d/1GZdS9IrlIgZQPwD7FfxELz3IfQM-cnXP/view?usp=sharing",
   3: "https://drive.google.com/file/d/1UxwSkzAXzwgpXHDWpzvweNvU7nzw8mB_/view?usp=sharing",
   4: "https://drive.google.com/file/d/1uRC7eRJrEVZtFGZ_e36aAWwGaL9KbmRm/view?usp=sharing",
+  5: "https://drive.google.com/file/d/1auyouqVIfS96l5HVR-GxTSeHSx1FgDvM/view?usp=sharing",
+  6: "https://drive.google.com/file/d/133m3jn8PP-qCpBdUPoIqcKIWBj4r-0gv/view?usp=sharing",
 };
 
 const ACTIVIDADES_VIEW_MAP = {
