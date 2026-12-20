@@ -1066,11 +1066,387 @@ const HANDBOOK_TEORIA = {
       }
     ]
   },
-  9: { subsub: [{ titulo: "Barreras Físicas", puntos: ["Cercas, muros y elementos perimetrales."] }] },
-  10: { subsub: [{ titulo: "Control de Accesos", puntos: ["Credenciales, biometría y exclusas."] }] },
-  11: { subsub: [{ titulo: "Detección de Intrusos", puntos: ["Sensores volumétricos y perimetrales."] }] },
-  12: { subsub: [{ titulo: "Videovigilancia", puntos: ["Cámaras IP y analítica inteligente."] }] },
-  13: { subsub: [{ titulo: "CPTED", puntos: ["Prevención del delito mediante diseño ambiental."] }] },
+  9: {
+    mapaConceptual: "Macro: Características de un PPS bien diseñado (Protección en Profundidad, Consecuencia Mínima de Falla, Protección Equilibrada) ➔ Meso: Zonas Concéntricas (Perímetro Exterior, Perímetro del Edificio, Áreas Internas) ➔ Micro: Especificación de Cercas, Muros, Barreras Vehiculares, Clear Zone e Iluminación.",
+    subsub: [
+      {
+        titulo: "1. Las Tres Características de un PPS Bien Diseñado",
+        puntos: [
+          "Protección en profundidad (defense in depth): el adversario debe superar varias capas sucesivas, no una sola. La cerca exterior demora, el clear zone lo expone, el PIDS detecta, los guardias responden y en el edificio encuentra controles adicionales.",
+          "Consecuencia mínima de falla de componente: ningún elemento aislado debe poder derribar el sistema completo. Si una cámara, un sensor o una cerradura falla, el sistema conserva capacidad de detección, retardo y respuesta.",
+          "Protección equilibrada (balanced protection): todas las vías de ataque hacia un mismo activo deben ofrecer un tiempo de retardo comparable. Reforzar los cuatro muros de una sala de servidores y dejar la puerta con una cerradura común destruye el equilibrio: el adversario usará la puerta.",
+          "Los tres beneficios concretos de la protección en profundidad: aumenta la incertidumbre del adversario sobre el sistema, le exige una preparación más exhaustiva antes de atacar y crea pasos adicionales donde puede fallar o abortar la misión.",
+          "Causas típicas de falla de un componente (§2.1.2): factores ambientales no previstos en el diseño original, fallas de diseño del propio componente y fallas provocadas deliberadamente por el adversario como parte del ataque."
+        ]
+      },
+      {
+        titulo: "2. Dónde Nacen Realmente las Vulnerabilidades",
+        puntos: [
+          "Hallazgo central de la Parte II: las vulnerabilidades principales de un PPS rara vez provienen del diseño conceptual, sino de la ejecución — selección, instalación, mantenimiento, operación o integración inadecuadas.",
+          "Agravantes habituales: capacitación insuficiente y procedimientos pobres o inexistentes. El mejor equipo mal operado rinde menos que un equipo modesto bien gestionado.",
+          "Acoplamiento tecnología-procedimiento: todo cambio tecnológico en el PPS obliga a actualizar los procedimientos del sitio, porque el equipo nuevo cambia qué se detecta, quién evalúa la alarma y cómo se responde.",
+          "Alcance de la capacitación del personal de seguridad: además de operar el equipo, debe cubrir conciencia de seguridad y procedimientos de mantenimiento, para que el operador detecte una falla o un uso indebido antes de que se convierta en una brecha.",
+          "Qué elementos de diseño conviene incorporar a los procedimientos (§2.3): depende del valor del activo, la amenaza definida, la probabilidad de ataque y la consecuencia de la pérdida — las mismas variables del análisis de riesgo, no una lista genérica aplicable a cualquier sitio."
+        ]
+      },
+      {
+        titulo: "3. Criterios de Diseño y Medidas de Desempeño",
+        puntos: [
+          "Criterio basado en desempeño (performance-based): mide la contribución real del elemento al rendimiento del sistema — probabilidad de detección, minutos de retardo, tiempo de respuesta.",
+          "Criterio basado en características (feature-based): solo confirma presencia o ausencia del elemento, típicamente con una lista de verificación. Dice que hay una cerca, no si esa cerca detiene a alguien.",
+          "Medidas de desempeño de la función de detección: la probabilidad de detección y el tiempo necesario para comunicar y evaluar la alarma. El tiempo de penetración pertenece a retardo y el tiempo de despliegue a respuesta.",
+          "Función de la barrera dentro del modelo: la barrera aporta retardo (delay); no detecta por sí sola. Por eso toda barrera relevante se acompaña de un medio de detección.",
+          "Selección de barreras según el riesgo: la decisión entre cerca y muro, o entre perfiles de barrera vehicular, se deriva del análisis de riesgo previo — qué amenazas enfrenta el sitio y cuántos minutos de retardo se necesitan contra ellas — no del catálogo del proveedor ni del presupuesto disponible."
+        ]
+      },
+      {
+        titulo: "4. Zonas Concéntricas y Elección Cerca-Muro",
+        puntos: [
+          "Modelo de zonas concéntricas: perímetro exterior, que delimita la propiedad con cercas, muros y barreras vehiculares; perímetro del edificio, que controla el acceso a la estructura mediante puertas, ventanas y fachada; y áreas internas, donde residen los activos críticos con controles propios.",
+          "Trade-off muro frente a cerca de eslabón de cadena: el muro entrega más retardo, sobre todo ante vehículos, y bloquea la visibilidad hacia el interior protegiendo los activos de la observación externa; pero también ciega al guardia hacia afuera. La cerca permite vigilancia en ambos sentidos y cuesta menos, con menor retardo.",
+          "Puertas y ventanas como punto más débil: son aberturas funcionales en una envolvente diseñada para resistir, y por eso su resistencia es casi siempre inferior a la de paredes, pisos y techos. Un perímetro se evalúa por su abertura más débil.",
+          "Número de puntos de acceso: el mínimo necesario desde el punto de vista de seguridad, porque cada acceso es una vulnerabilidad potencial, pero suficiente para la operación normal y para la evacuación de emergencia conforme a la normativa de vida segura.",
+          "Especificación mínima de cerca de eslabón de cadena en instalación de mediano riesgo: 1,8 metros (6 pies) de altura más extensión superior de alambre de púas o concertina.",
+          "Dirección de la extensión superior: inclinada hacia afuera, en dirección del atacante, porque la lógica es direccional — así dificulta el escalamiento desde el exterior. Vertical o inclinada hacia adentro facilitaría al intruso el paso final."
+        ]
+      },
+      {
+        titulo: "5. Clear Zone, Iluminación y Detección Perimetral",
+        puntos: [
+          "Clear zone (zona despejada): espacio libre a ambos lados de la cerca, típicamente de 3 a 5 metros por lado. Elimina puntos de ocultamiento, permite patrullar y observar, y evita que objetos o vegetación sirvan de apoyo para escalar.",
+          "Árboles con ramas sobre la cerca: vulnerabilidad física documentada, porque permiten escalar desde fuera y descender al interior anulando por completo la función de retardo de la cerca. Se documenta como hallazgo y se corrige podando o reubicando la línea perimetral.",
+          "Iluminación perimetral: parte integral del sistema de barreras. Debe iluminar el clear zone sin dejar sombras, orientarse de modo que el guardia interior no quede deslumbrado y permitir que el CCTV opere con el contraste que necesita.",
+          "PIDS (Perimeter Intrusion Detection System): cubre la función de detección mientras la barrera cumple la de retardo. Detecta la tentativa en tiempo real y alerta al equipo de respuesta; incluye sensores de vibración en cerca, cables enterrados, barreras de microondas e infrarrojos.",
+          "Corte del suministro eléctrico antes de forzar el acceso: el diseño responde con energía de respaldo para los componentes críticos y con supervisión de línea, de modo que la pérdida de alimentación genere alarma en lugar de silencio.",
+          "Vigilancia técnica y barridos (sweeps): complementan el perímetro frente a la intrusión encubierta y la escucha no autorizada, que ninguna cerca detiene."
+        ]
+      },
+      {
+        titulo: "6. Protección Vehicular y Anti-VBIED",
+        puntos: [
+          "Standoff distance: distancia entre el punto posible de detonación y la estructura protegida. Es uno de los conceptos centrales del diseño anti-VBIED, porque la onda de presión se disipa con el cuadrado de la distancia: duplicar la separación reduce el daño estructural de forma drástica.",
+          "Diseño del acceso vehicular: combina standoff, medidas de reducción de velocidad — serpentines o chicanes y resaltos — que impiden al vehículo alcanzar velocidad de impacto, y una barrera capaz de detener la masa y velocidad previstas.",
+          "Barreras vehiculares activas: se mueven para permitir el acceso autorizado y bloquean el no autorizado. Incluyen pilones hidráulicos retráctiles, barras de seguridad, placas de cuña y bloqueadores de carriles.",
+          "Jersey barriers o bloques tipo New Jersey: barreras de concreto prefabricadas de perfil trapezoidal, conectables en serie, reutilizables y reubicables, con buena capacidad de protección vehicular. Su ventaja sobre el muro permanente es la flexibilidad de despliegue.",
+          "Piggybacking vehicular: equivalente vehicular del tailgating peatonal — un vehículo no autorizado cruza aprovechando que la barrera se abrió para uno autorizado. Se previene con control de un vehículo a la vez, detección de presencia en el carril y barreras de cierre rápido.",
+          "Man trap, porta o esclusa peatonal: cámara de dos puertas interbloqueadas en la que la persona se autentica entre ambas. Imposibilita el tailgating porque el sistema no deja pasar a dos personas con una sola credencial, y se recomienda en accesos de alta criticidad."
+        ]
+      },
+      {
+        titulo: "7. CPTED Aplicado al Perímetro",
+        puntos: [
+          "Vigilancia natural: el diseño permite que personas legítimas vean aproximarse una amenaza, mediante líneas de visión limpias, iluminación y ubicación de ventanas y accesos.",
+          "Control natural de accesos: el diseño canaliza el movimiento hacia puntos controlados mediante senderos, jardineras y cambios de nivel, en lugar de depender solo de prohibiciones.",
+          "Refuerzo territorial: el diseño comunica que el espacio tiene dueño y está vigilado, con señalización, cambios de pavimento y transiciones claras entre lo público y lo privado.",
+          "Mantenimiento: un perímetro descuidado — vegetación crecida, luminarias quemadas, cercas dañadas — señala ausencia de control y eleva la probabilidad de ataque.",
+          "Cerca perimetral dañada y no reparada: más allá de la brecha física, indica un fallo del programa de mantenimiento y comunica al observador que el sitio no está supervisado."
+        ]
+      }
+    ]
+  },
+  10: {
+    mapaConceptual: "Macro: Principio de Proporcionalidad (nivel de autenticación según criticidad de la zona) ➔ Meso: Zonas de Seguridad + Ciclo de Vida de la Credencial + Escuelas CPTED ➔ Micro: Factores de Autenticación, Anti-Passback, Fail-Safe/Fail-Secure y Parámetros de Diseño del Entorno.",
+    subsub: [
+      {
+        titulo: "1. Zonas de Seguridad y Proporcionalidad",
+        puntos: [
+          "Zonas de seguridad: categorizan las áreas según su criticidad para fijar un nivel de autenticación proporcional. Zona pública — lobby y recepción, sin autenticación o con registro de visitantes; zona restringida — acceso con credencial; zona crítica — autenticación reforzada y registro completo.",
+          "Zona controlada (§3.2): área sensible como la sala de cómputo o el muelle de carga, con acceso limitado al personal que trabaja allí y no abierta al público general.",
+          "Principio de proporcionalidad: el nivel de autenticación debe corresponder al riesgo del activo protegido. Un centro de datos justifica autenticación multifactor; una oficina administrativa no.",
+          "Need-to-know y need-to-go: mínimo privilegio aplicado al acceso físico. El empleado accede solo a las áreas estrictamente necesarias para sus funciones; el administrador de TI necesita el centro de datos, el contador no.",
+          "Segregación de funciones (separation of duties): nadie debe poder completar por sí solo un proceso crítico. Quien programa las credenciales no debe ser quien autoriza los accesos ni quien audita el sistema."
+        ]
+      },
+      {
+        titulo: "2. Autenticación: los Tres Factores",
+        puntos: [
+          "Algo que tienes: tarjeta de proximidad, llave, token. Es el factor más común y el más fácil de prestar, perder o clonar.",
+          "Algo que sabes: PIN, contraseña, código. No se pierde físicamente pero se comparte, se observa y se olvida.",
+          "Algo que eres: biometría — huella, iris, reconocimiento facial. Vincula la credencial a la persona, no al objeto.",
+          "Autenticación multifactor: combina factores de categorías distintas. Dos tarjetas no son dos factores; tarjeta más PIN sí lo son.",
+          "Cuándo aplicar biometría: solo donde el riesgo lo justifica. Agrega costo de lector, fricción operacional por el mayor tiempo de autenticación y consideraciones de privacidad sobre el dato biométrico, de modo que su uso indiscriminado es desproporcionado.",
+          "Código de coacción (duress code): el usuario tiene un PIN normal y otro de coacción. Si lo obligan a abrir, ingresa el de coacción: la puerta se abre con normalidad y el sistema envía una alarma silenciosa, sin delatar al usuario ante el agresor."
+        ]
+      },
+      {
+        titulo: "3. Vulnerabilidades Clásicas del Control de Accesos",
+        puntos: [
+          "Tailgating o piggybacking peatonal: la vulnerabilidad más frecuente. La persona autorizada abre y una no autorizada entra detrás antes del cierre. Contramedidas: esclusas, torniquetes de altura completa, detección de ocupación, señalización y cultura de no permitir el paso.",
+          "Anti-passback: resuelve el préstamo de credencial — A entra, pasa la tarjeta hacia afuera y B la usa. El sistema rechaza una entrada si no registró la salida previa de esa credencial.",
+          "Credential creep: acumulación de accesos a lo largo de los años. Un empleado con cinco años puede conservar acceso a doce áreas cuando su rol actual requiere tres. Cada acceso sobrante es superficie de ataque y se corrige con recertificación periódica.",
+          "Falta de integración entre el control de accesos y recursos humanos: cuando la baja de personal no dispara la revocación automática, el sistema queda dependiendo de un aviso manual que suele no ocurrir.",
+          "Credenciales activas de exempleados: vulnerabilidad crítica y sistémica, no un error puntual, porque revela que el procedimiento de desvinculación no se ejecuta. El hallazgo se clasifica por la falla del proceso, no por el número de tarjetas.",
+          "Standalone frente a networked: el sistema standalone autentica localmente en cada lector, por lo que revocar una credencial obliga a actualizar físicamente lector por lector; el sistema en red revoca de forma central e inmediata y centraliza los registros."
+        ]
+      },
+      {
+        titulo: "4. Ciclo de Vida de la Credencial",
+        puntos: [
+          "Onboarding: emisión con los accesos estrictamente necesarios para el rol, bajo need-to-go.",
+          "Cambios: actualización cuando el empleado cambia de puesto o de sede, agregando lo nuevo y retirando lo anterior.",
+          "Offboarding: revocación inmediata y recuperación física de la credencial al terminar la relación laboral.",
+          "Provisioning completo: verificación de identidad, autorización documentada por el supervisor o recursos humanos, configuración de los accesos del rol, entrega registrada y constancia firmada.",
+          "Control de acceso basado en roles (RBAC): en lugar de administrar permisos persona por persona, se definen perfiles por rol y se asigna el perfil. Simplifica la administración, hace auditable el criterio y evita que cada alta se decida por correo.",
+          "Credenciales de visitante: limitadas al área específica, temporales por el día o por la visita, visualmente distintivas y devueltas a la salida con registro de entrada y salida.",
+          "Registro mínimo del sistema: quién — identificador del titular de la credencial; dónde — punto de acceso específico; cuándo — fecha y hora; y resultado — autorizado o denegado. Sin el resultado, el registro no sirve para investigar intentos fallidos."
+        ]
+      },
+      {
+        titulo: "5. Life Safety: el Límite No Negociable",
+        puntos: [
+          "La vida humana tiene precedencia sobre la protección de activos. Es un principio no negociable, alineado con los códigos de vida segura y construcción.",
+          "Las salidas de emergencia deben poder abrirse siempre desde el interior sin llave, sin credencial y sin conocimiento especial, por mucho que eso reduzca el control.",
+          "Fail-safe: ante falla de energía o del sistema, la cerradura libera y la puerta se abre. Prioriza la evacuación y es el modo obligatorio en rutas de escape.",
+          "Fail-secure: ante la falla, la puerta permanece cerrada. Prioriza la protección del activo y se usa donde no hay ocupación o no es ruta de salida.",
+          "Decidir entre ambos no es una preferencia técnica: depende de si esa puerta es vía de evacuación. Un almacén de alto valor sin ocupación admite fail-secure; una escalera de emergencia nunca."
+        ]
+      },
+      {
+        titulo: "6. CPTED: Escuelas, Estrategias y Método",
+        puntos: [
+          "Jane Jacobs (1961) introdujo los 'ojos en la calle': la vigilancia natural desde áreas de uso intenso distingue lo público de lo privado y previene el delito. Es el antecedente directo del CPTED.",
+          "Espacio defendible de Oscar Newman: territorialidad, vigilancia natural, imagen y entorno o contexto del lugar — cuatro componentes.",
+          "Las cuatro estrategias del CPTED: control natural de accesos, vigilancia natural, refuerzo territorial y mantenimiento, este último ligado a la teoría de las ventanas rotas.",
+          "Las tres medidas de implementación: naturales, logradas por el propio diseño; mecánicas, como cerraduras, cámaras y cercas; y organizacionales, como patrullas, conserjes y vigilancia vecinal.",
+          "Método 3-D de Crowe: Designación cubre el propósito del espacio, Definición cómo están establecidos sus límites físicos y sociales y quién es su propietario o responsable, y Diseño su forma física.",
+          "CPTED de segunda generación (Saville y Cleveland, 2008): añade el ingrediente social — cohesión, umbral de capacidad, conectividad y cultura comunitaria — sin descartar el diseño físico de la primera generación.",
+          "Prevención situacional del delito (Cornish y Clarke), cuatro enfoques: incrementar el esfuerzo, incrementar el riesgo, disminuir los beneficios esperados y eliminar las excusas.",
+          "Selección del objetivo (Weisel, 2005): el delincuente confiado se siente atraído por objetivos poco protegidos, con vigilancia deficiente y buena posibilidad de escape.",
+          "Repetición de la victimización: un lugar o una persona ya victimizada tiene mayor riesgo de volver a serlo, de modo que reforzar la seguridad justo después del primer incidente es cuando más rinde.",
+          "Control espacial y temporal, aplicado a una escuela: separar adultos de menores mediante vigilancia natural, programar horarios distintos por nivel y definir el movimiento esperado en cada momento del día."
+        ]
+      },
+      {
+        titulo: "7. Parámetros de Diseño del Entorno",
+        puntos: [
+          "Vegetación: setos y arbustos bajos por debajo de 3 pies (1 m) y copas de árboles por encima de 8 pies (2,5 m), para mantener despejada la línea de visión.",
+          "Columnas de estacionamiento: redondas o rectangulares en vez de cuadradas, porque las cuadradas generan puntos ciegos que pueden ocultar a un agresor.",
+          "Planta del edificio: rectangular simple antes que en forma de L, porque las esquinas entrantes hacen que las ondas de una explosión reboten y se amplifiquen dentro de la estructura por difracción.",
+          "Estacionamiento no controlado: distancia mínima sugerida de 100 pies (30 m) respecto del edificio, para reducir el efecto de una eventual explosión vehicular.",
+          "Ubicación de cajeros automáticos: evitar emplazamientos próximos a bares u otros establecimientos con consumo de alcohol o drogas, por la mayor tasa de delincuencia asociada."
+        ]
+      }
+    ]
+  },
+  11: {
+    mapaConceptual: "Macro: Función DETECT del modelo de 5 funciones ➔ Meso: Tres Pilares del Sensor (PD, NAR, Vulnerabilidad a la Anulación) + Línea Continua de Detección ➔ Micro: Tecnologías de Sensor, Supervisión de Línea, Tamper, Zone Mapping y Pruebas de Aceptación.",
+    subsub: [
+      {
+        titulo: "1. Función y Lógica del IDS",
+        puntos: [
+          "El sistema de detección de intrusos (IDS) cumple la función DETECT dentro del modelo Deter-Detect-Delay-Respond-Recover. Su valor no está en alarmar, sino en alarmar con suficiente anticipación para que la respuesta llegue antes de que el adversario complete su objetivo.",
+          "Time-to-detect (TTD): tiempo que transcurre entre el inicio de la intrusión y la alarma evaluada. Entra directamente en la ecuación del sistema — el tiempo disponible para responder es el retardo de las barreras menos el tiempo de detección y el tiempo de reacción del operador. Un TTD alto consume el retardo que pagaron las barreras.",
+          "IDS perimetral frente a IDS interior: el perimetral es la primera capa y detecta la violación del límite exterior, cuando el adversario aún está fuera o en el clear zone; el interior es la segunda capa y detecta al que ya penetró la envolvente. La protección en profundidad exige ambas.",
+          "IDS monitoreado frente a local: el monitoreado transmite a una central que verifica el evento y notifica a la respuesta o a las autoridades, garantizando atención incluso sin personal en sitio; el local solo activa una sirena y depende de que alguien la escuche y actúe.",
+          "Panel de control: es el cerebro del sistema. Recibe las señales de todos los sensores, aplica la lógica — si el sistema está armado, qué zona se activó, si la condición exige alarma — y comunica el evento al operador y a la central.",
+          "Protección en profundidad aplicada a sensores: usar varias líneas de detección aumenta la probabilidad de que al menos una capa detecte al intruso aunque una línea individual falle o sea derrotada."
+        ]
+      },
+      {
+        titulo: "2. Los Tres Pilares de Desempeño",
+        puntos: [
+          "Probabilidad de detección (PD): proporción de intrusiones reales que el sensor detecta. Es el primer pilar y el único que mide capacidad efectiva.",
+          "Tasa de alarmas no deseadas (NAR): frecuencia con que el sensor alarma sin intrusión. Agrupa las alarmas falsas, originadas por fallo del propio equipo, y las alarmas no deseadas, causadas por el entorno — fauna, clima, interferencia electromagnética.",
+          "Vulnerabilidad a la anulación: facilidad con que el adversario puede derrotar el sensor. Un sensor de PD alta que se burla con un movimiento lento no protege.",
+          "Especificación típica: PD mínima declarada de 90 % para la línea de detección, con un nivel de confianza del 95 % para esa medición. El número sin el nivel de confianza no significa nada.",
+          "Las dos formas de derrotar un sensor: evitarlo, pasando por fuera de su zona de detección, o engañarlo, atravesando la zona normal sin generar alarma — típicamente moviéndose muy lento.",
+          "Falsas alarmas como mayor problema operacional: cuando el sistema alarma constantemente sin intrusión real, los operadores desarrollan fatiga de alarma y terminan ignorando o inhibiendo las zonas, de modo que el sistema queda neutralizado por su propio ruido."
+        ]
+      },
+      {
+        titulo: "3. Clasificación de Sensores",
+        puntos: [
+          "Activo frente a pasivo: el sensor activo emite una señal y mide los cambios en ella — microondas biestáticas, haz de infrarrojos; el pasivo solo escucha la energía que el entorno o el intruso emiten — PIR, acústicos, de vibración.",
+          "Volumétrico frente a lineal: el volumétrico alarma por movimiento o presencia dentro de un volumen de espacio; el lineal detecta solo a lo largo de una línea estrecha de cobertura, como un borde, un cable o un haz.",
+          "Los cinco ejes de clasificación de un sensor exterior: pasivo o activo, encubierto o visible, línea de visión o seguimiento del terreno, volumétrico o lineal, y por aplicación — montado en valla, enterrado o autosoportado.",
+          "Microondas biestático: transmisor y receptor separados generan un campo de microondas; el cuerpo que cruza ese campo produce un cambio de fase que el receptor interpreta como alarma.",
+          "Haz de infrarrojos (beam detector): proyecta un haz o cortina entre transmisor y receptor, y la interrupción genera la alarma. El corte transversal típico del volumen de detección es de 2 a 6 pulgadas (5 a 15 cm) de ancho.",
+          "Fibra óptica perimetral: el cable instalado en la cerca actúa como sensor distribuido — cualquier perturbación mecánica, escalamiento o corte altera la luz transmitida y localiza el punto afectado. Es inmune a la interferencia electromagnética.",
+          "Cable coaxial con portadora frente a sensor de perturbación de cercas: el coaxial detecta por cambio en el campo electromagnético radiado alrededor del cable; el de perturbación usa transductores — piezoeléctricos, geófonos — que sienten directamente la vibración o la tensión.",
+          "Sensor de efecto Hall en puertas: mide la intensidad y la polaridad del campo magnético, no solo su presencia. Por eso es más difícil de burlar que un interruptor magnético simple, al que un imán externo puede engañar.",
+          "Sensores de rotura de cristal: el pasivo usa un micrófono que escucha la frecuencia característica de la rotura, normalmente por encima de 20 KHz; el activo coloca un transductor sobre el propio cristal. El patrón acústico que se busca es el impacto de baja frecuencia seguido de inmediato por la fragmentación de alta frecuencia.",
+          "Sensor de malla o rejilla frente a sensor de vibración: la malla detecta el corte o rotura física del propio alambre que cubre una abertura como una ventilación o claraboya; el de vibración detecta el impacto o el esfuerzo de corte transmitido a una pared o superficie.",
+          "Sensor de alfombra o tapete: umbral de peso configurable, ajustable dentro de un rango aproximado de 24,4 a 97,6 kg/m².",
+          "VMD digital frente a analógico: el digital divide la escena en celdas y las procesa por separado, lo que permite ajustar la sensibilidad por zona y reduce las alarmas no deseadas frente al analógico, que evalúa la señal de video completa de forma uniforme."
+        ]
+      },
+      {
+        titulo: "4. Tecnología Dual y Lógica AND",
+        puntos: [
+          "Sensor de doble tecnología (dual-tech): combina dos principios físicos distintos, típicamente PIR que detecta calor corporal y microondas que detecta movimiento por efecto Doppler.",
+          "Lógica de puerta AND: solo genera alarma cuando ambas tecnologías detectan dentro de un intervalo determinado. Como cada tecnología tiene causas de alarma no deseada diferentes, es improbable que ambas se activen a la vez por una causa espuria.",
+          "Costo de la puerta AND: reduce mucho la NAR, pero introduce un pequeño retraso en la detección y baja algo la PD, porque exige que las dos tecnologías acierten.",
+          "Efecto Doppler como fuente de problema: es el cambio de frecuencia que el sensor registra cuando un objeto se mueve en su campo; vehículos cercanos o luminarias fluorescentes con gas ionizado producen un cambio similar y generan alarma.",
+          "Línea continua de detección: el perímetro debe formar un anillo cerrado sin brechas. Donde el sensor principal no cubre de forma uniforme — esquinas, puertas de servicio — se necesita un sensor alternativo para esa zona."
+        ]
+      },
+      {
+        titulo: "5. Entorno y Causas de Alarma No Deseada",
+        puntos: [
+          "Selección de sensores exteriores: debe considerar el entorno completo — lluvia que activa sensores de vibración, viento que mueve vegetación y dispara PIR, frío extremo que afecta la electrónica, y fauna local.",
+          "Rango térmico exigible a un sensor exterior: operación de -30 °F a 150 °F (-34 °C a 66 °C) con hasta 95 % de humedad relativa, considerablemente más amplio que el del sensor interior, de 32 °F a 120 °F.",
+          "Ruido de fondo: el tráfico de carreteras, los ferrocarriles y los aeropuertos cercanos son fuentes típicas que generan alarmas no deseadas en sensores exteriores.",
+          "Condiciones interiores que afectan al sensor, además de la temperatura: energía electromagnética de líneas de distribución, radiofrecuencia y equipos telefónicos; radiación nuclear; y energía acústica de compresores y maquinaria.",
+          "PIR y luz solar directa: la radiación que entra por ventanas, o el calor que el sol genera en objetos del área, crea gradientes de temperatura que el PIR interpreta como movimiento de un cuerpo.",
+          "Ubicación del PIR: considerar el patrón de detección — la mayoría detecta mejor el movimiento transversal al haz que el frontal —, las fuentes de calor fijas y las corrientes de aire.",
+          "Sensores inalámbricos: cuando varios transmiten en el mismo rango se producen colisiones de radiofrecuencia, los mensajes se pierden o se bloquean entre sí y el receptor deja de recibir el estado esperado del sensor.",
+          "Exposición del cableado exterior: los sensores al aire libre son los más expuestos, por lo que se recomienda blindaje, puesta a tierra adecuada cerca de la zona despejada y, en alta seguridad, canalización en tubo metálico."
+        ]
+      },
+      {
+        titulo: "6. Resiliencia: Supervisión de Línea, Tamper e Inhibición",
+        puntos: [
+          "Supervisión de línea (line supervision): si el adversario corta el cable entre el sensor y el panel, un sistema sin supervisión no detecta la falla y el panel interpreta silencio como normalidad. Con supervisión, el corte o el cortocircuito generan alarma de problema.",
+          "Detección de manipulación (tamper detection): función de meta-seguridad que alarma cuando alguien intenta neutralizar el sensor antes de la intrusión — abrir la carcasa, desconectar cables, cubrir el lente.",
+          "Protección contra manipulación en el cableado: interruptores en cajas de conexión y canalización metálica que alarman si alguien abre, desconecta o manipula físicamente el sensor o su cableado.",
+          "Inhibición de zona (zone bypass): función legítima pero que exige control — el técnico que trabaja fuera de horario en un área protegida necesita inhibir esa zona, y por eso la inhibición se autoriza, se registra y se revierte automáticamente al finalizar la ventana.",
+          "Alarma en cascada (escalation): si el operador no confirma la alarma dentro del tiempo definido, el sistema la escala al supervisor, luego a la central y luego a la respuesta externa. Garantiza que ningún evento quede sin atención por omisión del operador.",
+          "Zone mapping: diseño de las zonas de detección agrupando sensores en zonas lógicas — planta baja norte, sala de servidores — en lugar de una alarma genérica para todo el edificio. Permite que la respuesta sepa a dónde ir y acorta el tiempo de evaluación."
+        ]
+      },
+      {
+        titulo: "7. Pruebas, Normas y Certificación",
+        puntos: [
+          "Prueba de aceptación del IDS: cada sensor se prueba individualmente, no por muestreo; la cobertura se verifica caminando la zona de detección declarada; la tasa de falsas alarmas se mide contra el límite especificado; y se documenta el resultado de cada punto.",
+          "Regla de las dos personas (§4.4.3): las pruebas las realizan dos personas autorizadas en conjunto, para que ninguna persona sola pueda comprometer la seguridad de la instalación durante la prueba.",
+          "UL: aprueba dispositivos de seguridad y mantiene listas públicas de productos certificados.",
+          "NFPA 72: código de la National Fire Protection Association que consolidó los antiguos códigos 71 y 72A-H.",
+          "ASTM, mediante su comité F-12 de Security Systems, publicó Building Security (Stroik, 1981), orientada a establecer una base de referencia para construir y evaluar sistemas de seguridad."
+        ]
+      }
+    ]
+  },
+  12: {
+    mapaConceptual: "Macro: Propósito del Sistema (Monitoreo + Evidencia Forense) ➔ Meso: Niveles de Imagen (Detección, Reconocimiento, Identificación) + Arquitectura (Cámara, VMS, Almacenamiento) ➔ Micro: FOV, fps, WDR, Retención Diferenciada, Cadena de Custodia y Privacidad.",
+    subsub: [
+      {
+        titulo: "1. Niveles de Imagen según el Propósito",
+        puntos: [
+          "Detección: responder si hay alguien ahí. Es el nivel más bajo y admite menor densidad de píxeles.",
+          "Reconocimiento: responder qué características tiene la persona — si es hombre o mujer, qué ropa lleva. Exige resolución intermedia.",
+          "Identificación: responder quién es esa persona concreta, con calidad suficiente para sostenerlo ante un tercero. Es el nivel más exigente y el que define la especificación de las cámaras de accesos.",
+          "Consecuencia de diseño: especificar toda la instalación al nivel de identificación encarece el sistema sin necesidad; especificarla toda al nivel de detección produce grabaciones inútiles cuando hay un incidente. El nivel se asigna cámara por cámara según lo que esa cámara deba probar.",
+          "Field of view (FOV): ángulo de escena que cubre la cámara. Un FOV amplio, de unos 120°, cubre más área pero reparte menos píxeles por metro, de modo que gana cobertura a costa del detalle. Es el intercambio central del diseño de cobertura.",
+          "Frame rate (fps): a 1-4 fps el video se ve entrecortado y puede perderse un movimiento rápido entre cuadros; alrededor de 15 fps el movimiento es continuo y utilizable forensemente; más allá aumenta el almacenamiento sin aportar valor probatorio proporcional."
+        ]
+      },
+      {
+        titulo: "2. Tipos de Cámara y su Uso",
+        puntos: [
+          "Cámara fija: cubre un encuadre constante y predecible. Es la base del sistema, porque garantiza que un punto crítico esté siempre grabado.",
+          "Cámara PTZ (pan-tilt-zoom): permite seguir un evento, pero tiene una limitación operacional crítica — mientras el operador la dirige hacia un punto, el área que normalmente cubría queda sin vigilancia. Por eso la PTZ complementa cámaras fijas, nunca las reemplaza en un punto crítico.",
+          "Cámara multisensor o panorámica 360°: útil en espacios abiertos grandes — estacionamientos, plazas, lobbies amplios, depósitos — donde sustituye a varias cámaras fijas con una sola instalación y un solo punto de cableado.",
+          "DVR frente a NVR: el DVR recibe señal analógica de cámaras tradicionales, la digitaliza y la almacena, haciendo el procesamiento en el propio equipo; el NVR recibe flujo ya digital de cámaras IP por red, de modo que el procesamiento ocurre en la cámara y el NVR gestiona y almacena.",
+          "VMS (Video Management System): el sistema operativo del CCTV IP moderno. Gestiona la grabación — continua, por movimiento, por horario o por evento —, la reproducción y búsqueda, los permisos de usuario y la integración con el control de accesos y las alarmas."
+        ]
+      },
+      {
+        titulo: "3. Iluminación, Contraluz y Condiciones Difíciles",
+        puntos: [
+          "Diseño de CCTV exterior: debe considerar el rango completo de iluminación, de la oscuridad nocturna al brillo solar directo, la sensibilidad mínima de la cámara en lux y la iluminación suplementaria necesaria.",
+          "Backlight o contraluz: vulnerabilidad frecuente en accesos con puerta al exterior. Si la cámara está dentro apuntando hacia la puerta, la luz del día detrás de la persona la convierte en una silueta negra, inútil para identificar.",
+          "WDR (Wide Dynamic Range): la respuesta a esa situación. Se aplica cuando en el mismo encuadre coexisten zonas muy brillantes y muy oscuras, porque una cámara estándar quema las brillantes o hunde las oscuras, pero no resuelve ambas.",
+          "Solución complementaria al contraluz: reubicar la cámara fuera del eje de la puerta o iluminar el rostro desde el interior, de modo que el sujeto no quede solo recortado contra la luz.",
+          "Indicadores de que un sistema de CCTV es efectivo: cobertura sin zonas muertas verificada en campo, calidad de imagen adecuada al propósito de cada cámara, retención suficiente para el ciclo de detección de incidentes y evidencia realmente utilizable. No son indicadores el número de cámaras ni el porcentaje de disponibilidad del equipo."
+        ]
+      },
+      {
+        titulo: "4. Almacenamiento y Retención",
+        puntos: [
+          "Cálculo del almacenamiento: depende de la resolución, el frame rate, el factor de compresión y los días de retención, multiplicado por el número de cámaras. Omitir cualquiera de esas variables produce un dimensionamiento equivocado.",
+          "Compresión: H.265 es aproximadamente un 50 % más eficiente que H.264 para la misma calidad percibida, lo que reduce el almacenamiento o permite más días con el mismo disco.",
+          "Retención diferenciada: asignar días distintos por zona según la criticidad — por ejemplo 15 días en un lobby de empleados y 90 días en la sala de servidores. Optimiza el almacenamiento sin sacrificar la evidencia donde importa.",
+          "Criterio para fijar la retención: el tiempo típico que tarda la organización en detectar ese tipo de incidente. Un hurto de inventario que se descubre en el conteo mensual requiere retención superior a 30 días o la grabación ya no existe cuando se la necesita."
+        ]
+      },
+      {
+        titulo: "5. Analítica, Metadatos y Modo de Monitoreo",
+        puntos: [
+          "Video analytics: convierte el CCTV de reactivo en proactivo. En lugar de exigir que un operador vigile decenas de cámaras de forma continua —algo operacionalmente insostenible—, el sistema detecta cruce de línea, merodeo, objeto abandonado o dirección prohibida y llama la atención del operador.",
+          "Metadatos de video: describen lo que ocurre en la escena y permiten buscar en lugar de revisar. Hacen posible consultar todas las apariciones de una persona con determinada característica en una ventana de tiempo, en vez de mirar horas de grabación.",
+          "LPR o ALPR (reconocimiento de placas): lee automáticamente la placa de cada vehículo que se aproxima, la compara contra listas blancas y negras y automatiza la decisión de acceso, además de dejar registro de cada ingreso y salida.",
+          "Monitoreo proactivo: observación en tiempo real para prevenir e intervenir durante el evento, cuando el intruso aún está en el perímetro.",
+          "Monitoreo reactivo: revisión posterior de la grabación para investigar y sostener la evidencia. Ambos usos son legítimos y el sistema debe diseñarse para los dos, no para uno solo."
+        ]
+      },
+      {
+        titulo: "6. Evidencia y Cadena de Custodia",
+        puntos: [
+          "Documentar la extracción: quién la realizó, cuándo, desde qué sistema, qué cámara y con qué marca de tiempo.",
+          "Verificar la integridad del archivo con una función hash — MD5 o SHA-256 — que permita demostrar después que el archivo no fue alterado.",
+          "Registrar cada transferencia de custodia, de modo que exista una línea continua entre la extracción y su presentación.",
+          "Almacenar la copia en un medio controlado, con acceso restringido y registrado.",
+          "Sin estos requisitos la grabación puede ser cuestionada y perder valor probatorio, aunque muestre con claridad lo ocurrido."
+        ]
+      },
+      {
+        titulo: "7. Privacidad y Marco Legal",
+        puntos: [
+          "Expectativa razonable de privacidad: baños, vestuarios y salas de lactancia están absolutamente prohibidos para cámaras, sin excepción por nivel de riesgo.",
+          "Condiciones para el CCTV en áreas comunes de trabajo, conforme a la normativa peruana de protección de datos personales (Ley 29733) y las directrices laborales: aviso de videovigilancia visible, finalidad limitada y declarada, acceso restringido a las grabaciones y plazo de conservación definido.",
+          "Aviso visible: los trabajadores deben saber que el sistema existe. La videovigilancia oculta en áreas laborales comunes carece de base y expone a la organización.",
+          "Uso limitado a la finalidad declarada: un sistema instalado para seguridad no se usa para controlar productividad o conducta sin una base propia que lo sustente.",
+          "Consecuencia de ignorarlo: además del riesgo legal y laboral, la evidencia obtenida puede resultar inadmisible justo cuando más se la necesita."
+        ]
+      }
+    ]
+  },
+  13: {
+    mapaConceptual: "Macro: Los Cuatro Principios CPTED (Vigilancia Natural, Control Natural de Accesos, Refuerzo Territorial, Mantenimiento) ➔ Meso: La Iluminación como Componente del PPS, no como Servicio de Alumbrado ➔ Micro: Foot-Candles por Zona, Uniformidad, Glare, Temperatura de Color y Luminarias de Emergencia.",
+    subsub: [
+      {
+        titulo: "1. Los Cuatro Principios del CPTED",
+        puntos: [
+          "Vigilancia natural: el entorno permite que los usuarios legítimos vean aproximarse a un extraño, mediante iluminación, líneas de visión despejadas y ventanas orientadas hacia los espacios de circulación.",
+          "Control natural de accesos: el diseño guía el comportamiento. Jardineras, senderos y cambios de nivel canalizan el movimiento hacia la entrada principal en lugar de depender solo de carteles y prohibiciones.",
+          "Refuerzo territorial: opera sobre la percepción. Un entorno bien mantenido y señalizado comunica que el espacio tiene un dueño activo que lo supervisa, lo que disuade a quien no pertenece.",
+          "Mantenimiento: cierra el ciclo. El deterioro visible — luminarias quemadas, cercas dañadas, vegetación crecida — comunica abandono y eleva la probabilidad de que el sitio sea elegido como objetivo.",
+          "Vigilancia natural aplicada a estacionamientos: se logra con diseño antes que con tecnología — pilares de perfil reducido en lugar de masivos que crean puntos ciegos, barandas transparentes, iluminación uniforme y líneas de visión continuas entre niveles.",
+          "Vegetación sin mantenimiento como vulnerabilidad progresiva: los arbustos altos junto a la cerca dan ocultamiento para la aproximación y los árboles de ramas bajas permiten el escalamiento, de modo que el jardín termina derrotando al perímetro."
+        ]
+      },
+      {
+        titulo: "2. Security Lighting frente a Alumbrado General",
+        puntos: [
+          "La iluminación de seguridad es un componente del sistema de protección física, con requerimientos propios: niveles mínimos por zona expresados en fc o lux, cobertura continua sin interrupciones, uniformidad controlada, respaldo de energía y resistencia a la manipulación.",
+          "El alumbrado general persigue confort visual y eficiencia energética; la iluminación de seguridad persigue capacidad de detección y evidencia utilizable. Un diseño que solo cumple el primero deja zonas ciegas aunque el recinto se vea bien iluminado.",
+          "Foot-candle (fc): unidad de iluminancia del sistema imperial, equivalente a 1 lumen por pie cuadrado. En el sistema métrico se usa el lux, donde 1 fc equivale aproximadamente a 10,76 lux.",
+          "La iluminación debe proyectarse hacia afuera del perímetro, porque crea una asimetría favorable: la zona exterior donde estaría el intruso queda iluminada y visible, mientras el defensor observa desde la penumbra sin ser deslumbrado ni expuesto.",
+          "Luminarias perimetrales: grado de protección IP alto por la exposición a la intemperie, construcción antivandálica porque el intruso puede intentar inutilizarlas, y alimentación protegida contra la manipulación del cableado."
+        ]
+      },
+      {
+        titulo: "3. Niveles de Iluminancia por Zona",
+        puntos: [
+          "Clear zone perimetral en instalación de mediano riesgo: al menos 0,5 fc en el punto más oscuro. Es el nivel que permite al CCTV capturar imágenes utilizables y al guardia distinguir una silueta y su movimiento.",
+          "Puntos de acceso vehicular con inspección: nivel considerablemente más alto, porque el guardia debe poder ver el interior del vehículo, el compartimento de carga, la zona bajo el chasis y los documentos que revisa.",
+          "Rutas de evacuación: el criterio se alinea con el código de vida segura, con un mínimo a nivel del piso en operación normal y 1 fc con el sistema de emergencia activo durante el tiempo exigido.",
+          "El nivel se especifica en el punto más desfavorable, no como promedio del área. Un promedio aceptable puede esconder un punto negro justo donde el perímetro es más vulnerable.",
+          "Cálculo de luminarias: se hace con fotometría profesional — método de cavidad zonal o software de simulación — que considera la curva de distribución de la luminaria, la altura de montaje, el espaciamiento, las reflectancias y el factor de mantenimiento. No se estima por metros cuadrados ni por analogía con otra instalación."
+        ]
+      },
+      {
+        titulo: "4. Uniformidad, Glare y Temperatura de Color",
+        puntos: [
+          "Uniformidad de iluminación: relación entre la iluminancia máxima y la mínima del área. Una iluminación desigual crea zonas de sombra entre luminarias, y el ojo adaptado a la zona brillante no ve nada en la oscura.",
+          "Por qué la uniformidad importa más que la potencia total: una luz muy intensa mal distribuida produce contrastes que degradan tanto la visión del guardia como la imagen de la cámara.",
+          "Glare o deslumbramiento: la luz apuntada directamente a los ojos del guardia o al sensor de la cámara genera una zona de ceguera en esa dirección, que el adversario puede usar como corredor de aproximación.",
+          "Temperatura de color y consecuencia forense: la cámara reproduce los colores según la luz disponible. Una lámpara de sodio de alta presión, de luz amarilla intensa en torno a 2000 K, distorsiona los colores y hace imposible describir con fidelidad la ropa o el vehículo del sospechoso.",
+          "Criterio práctico: donde se necesite evidencia de color, la fuente debe tener temperatura e índice de reproducción cromática adecuados, aunque consuma algo más que una alternativa monocromática."
+        ]
+      },
+      {
+        titulo: "5. Modo de Operación, Respaldo y Mantenimiento",
+        puntos: [
+          "Iluminación constante frente a reactiva: la constante garantiza que las cámaras capturen siempre con calidad y que el guardia tenga visibilidad permanente; la reactiva por sensor ahorra energía y puede sorprender al intruso, pero deja al sistema ciego justo en los segundos previos al encendido.",
+          "Criterio de elección: en perímetros con CCTV de grabación continua se prefiere iluminación constante; la reactiva se reserva para zonas secundarias o como complemento disuasivo.",
+          "Luminarias de emergencia: cumplen dos funciones distintas — vida segura, iluminando rutas de evacuación cuando falla la energía principal según el código aplicable, y continuidad de seguridad, manteniendo iluminados los puntos críticos para que el sistema de protección no quede ciego durante el corte.",
+          "Mantenimiento deficiente como vulnerabilidad de degradación: una lámpara quemada en el perímetro no es un incidente, es una brecha silenciosa que persiste hasta que alguien la reporta. Por eso la inspección de iluminación es parte del programa de mantenimiento preventivo y no de la atención de fallas.",
+          "Light trespass o derrame de luz: la luz de seguridad que invade propiedades vecinas genera conflictos con la comunidad y puede infringir ordenanzas locales, por lo que el diseño usa luminarias con control de distribución y apantallamiento en lugar de más potencia."
+        ]
+      }
+    ]
+  },
   14: { subsub: [{ titulo: "Comunicaciones", puntos: ["Redes seguras y radios redundantes."] }] },
   15: { subsub: [{ titulo: "Integración", puntos: ["Plataformas PSIM y convergencia."] }] },
   16: { subsub: [{ titulo: "Gestión de Proyectos", puntos: ["Planificación y presupuestos."] }] },
