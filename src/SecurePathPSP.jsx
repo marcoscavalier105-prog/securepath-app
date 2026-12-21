@@ -1926,18 +1926,31 @@ export default function SecurePathPSP() {
   };
 
   const cargarDatos = async (userId, token) => {
+    // El banco y el mapa de subtemas se piden por separado: si falla uno, el otro
+    // igual carga. Antes compartían try y un 401 en preguntas dejaba la app
+    // sirviendo el banco de respaldo sin forma de filtrar por subtema.
     try {
       const bancoRes = await dbGet("preguntas", "select=*&activa=eq.true", token);
       if (Array.isArray(bancoRes) && bancoRes.length > 0) {
         setBanco(bancoRes);
+      } else {
+        console.error("El banco de preguntas llegó vacío; se mantiene el respaldo local.");
       }
+    } catch (err) {
+      console.error("No se pudo cargar el banco de preguntas:", err);
+    }
 
+    try {
       // Mapa codigo -> id de subtema, para que el quiz pregunte solo del tema abierto
       const subRes = await dbGet("subtemas", "select=id,codigo", token);
       if (Array.isArray(subRes) && subRes.length > 0) {
         setMapaSubtemas(Object.fromEntries(subRes.map(s => [s.codigo, s.id])));
       }
+    } catch (err) {
+      console.error("No se pudo cargar el mapa de subtemas:", err);
+    }
 
+    try {
       const localKey = `sp_historial_detallado_${userId}`;
       const localHist = JSON.parse(localStorage.getItem(localKey) || "[]");
 
@@ -2199,18 +2212,19 @@ export default function SecurePathPSP() {
   const partirTema = (txt) => { const i = txt.indexOf(" "); return { codigo: txt.slice(0, i), nombre: txt.slice(i + 1) }; };
 
   // Preguntas del subtema abierto. La app numera D1-T3 y la base D1-ST3.
-  // Si el subtema no alcanza 3 preguntas, cae al dominio; si tampoco, al banco completo.
+  // La base identifica el subtema por subtema_id; el banco de respaldo, por el
+  // texto "D1-T3 ..." del campo subtema. Se aceptan las dos formas.
+  // Nunca devuelve el banco completo: antes que servir preguntas de otro tema,
+  // devuelve vacío y la vista avisa que el banco no cargó.
   const preguntasDelSubtema = (idx) => {
     const fuente = banco.length > 0 ? banco : BANCO_MAESTRO_FALLBACK;
     const codigoApp = String(SUBTEMAS_LISTA[idx] || "").split(" ")[0];
     const codigoDb = codigoApp.replace(/^D(\d+)-T/, "D$1-ST");
-    const dom = Number((codigoApp.match(/^D(\d+)/) || [])[1]) || null;
     const sid = mapaSubtemas[codigoDb];
-    const delSubtema = sid ? fuente.filter(p => p.subtema_id === sid) : [];
-    if (delSubtema.length >= 3) return delSubtema;
-    const delDominio = dom ? fuente.filter(p => Number(p.dominio_id) === dom) : [];
-    if (delDominio.length >= 3) return delDominio;
-    return fuente;
+    return fuente.filter(p =>
+      (sid && p.subtema_id === sid) ||
+      (p.subtema && String(p.subtema).split(" ")[0] === codigoApp)
+    );
   };
   const temaEnCurso = idxEnCurso >= 0 ? partirTema(SUBTEMAS_LISTA[idxEnCurso]) : null;
 
@@ -2827,6 +2841,17 @@ export default function SecurePathPSP() {
                     </p>
 
                     {!quizActivoSubtema ? (
+                      preguntasDelSubtema(subtemaActivo).length < 3 ? (
+                        <div style={{ background: C.dark, padding: 16, borderRadius: 8, border: `1px solid ${C.border}` }}>
+                          <div style={{ fontWeight: 700, marginBottom: 8, fontSize: 15 }}>No se pudieron cargar las preguntas de este subtema</div>
+                          <p style={{ color: C.muted, fontSize: 14, marginBottom: 12 }}>
+                            El quiz no se muestra porque las preguntas de este subtema no están disponibles en este momento. No te damos preguntas de otro tema para rellenar. Vuelve a entrar en unos minutos; si sigue igual, cierra sesión y vuelve a iniciarla.
+                          </p>
+                          <button onClick={() => window.location.reload()} style={{ padding: "10px 20px", background: C.dark, border: `1px solid ${C.border}`, color: C.white, borderRadius: 6, cursor: "pointer", fontSize: 14 }}>
+                            Reintentar
+                          </button>
+                        </div>
+                      ) : (
                       <button onClick={() => {
                         const seleccion = mezclarConOpciones(preguntasDelSubtema(subtemaActivo)).slice(0, 3);
                         setQuizActivoSubtema(seleccion);
@@ -2835,6 +2860,7 @@ export default function SecurePathPSP() {
                       }} style={{ padding: "12px 24px", background: C.gold, border: "none", color: C.white, fontWeight: "bold", borderRadius: 6, cursor: "pointer" }}>
                         Iniciar Quiz del Subtema (3 Preguntas)
                       </button>
+                      )
                     ) : (
                       <div>
                         {quizActivoSubtema.map((p, pIdx) => (
