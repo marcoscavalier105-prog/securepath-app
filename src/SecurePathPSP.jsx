@@ -366,7 +366,11 @@ const ACTIVIDADES_VIEW_MAP = {
 // ─── TEORÍA AMPLIADA ───────────────────────────────────────
 const HANDBOOK_TEORIA = {
   0: { 
-    mapaConceptual: "Macro: Universo Organizacional (Modelo PPIR) ➔ Meso: Ciclo Metodológico de 5 Fases (Inventario, Clasificación, Valoración, Priorización, Gobernanza) ➔ Micro: Cuantificación de Impacto Operacional y Criterios CID.",
+    mapaConceptual: {
+      ubicacion: "Todo lo que la organización debe proteger: personas, propiedad, información y reputación (modelo PPIR).",
+      recorrido: "Las cinco fases para caracterizarlos: inventario, clasificación, valoración, priorización y gobernanza.",
+      resultado: "Podrás cuantificar el impacto operacional de perder un activo y sustentar por qué uno es más crítico que otro.",
+    },
     subsub: [
       { 
         titulo: "1. Fundamentos Teóricos y Filosofía de Protección", 
@@ -435,7 +439,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   1: { 
-    mapaConceptual: "Macro: Entorno Geopolítico, Social y Criminal ➔ Meso: Taxonomía de Amenazas (Naturales, Humanas, Técnicas) y Modelo ICO ➔ Micro: Perfilación de Actores Hostiles.",
+    mapaConceptual: {
+      ubicacion: "El entorno que rodea a la instalación: geopolítico, social y criminal.",
+      recorrido: "La taxonomía de amenazas (naturales, humanas y técnicas) y el modelo ICO: intención, capacidad y oportunidad.",
+      resultado: "Podrás perfilar a un actor hostil y construir la amenaza base de diseño (DBT).",
+    },
     subsub: [
       { 
         titulo: "1. Naturaleza y Taxonomía de las Amenazas", 
@@ -516,7 +524,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   2: { 
-    mapaConceptual: "Macro: Definición y Taxonomía (Física, Electrónica, Administrativa) ➔ Meso: Metodología de referencia de 6 Pasos (Desde Alcance hasta Recomendaciones) ➔ Micro: Cálculo de Severidad y Estrategias de Remediación.",
+    mapaConceptual: {
+      ubicacion: "Las tres familias de vulnerabilidad: física, electrónica y administrativa.",
+      recorrido: "Los seis pasos de la metodología de evaluación, desde el alcance hasta las recomendaciones.",
+      resultado: "Podrás calcular la severidad de una vulnerabilidad y elegir su estrategia de remediación.",
+    },
     subsub: [
       { 
         titulo: "1. Definición Oficial y Conceptos Fundamentales", 
@@ -587,7 +599,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   3: { 
-    mapaConceptual: "Macro: Ecuación del Riesgo ➔ Meso: Valoración de Impacto y Consecuencias ➔ Micro: Análisis Cuantitativo (SLE, ARO, ALE) y BIA.",
+    mapaConceptual: {
+      ubicacion: "La ecuación del riesgo: amenaza, vulnerabilidad y consecuencia.",
+      recorrido: "La valoración del impacto y el análisis de consecuencias, en versión cualitativa y cuantitativa.",
+      resultado: "Podrás calcular SLE, ARO y ALE, ubicar el riesgo en la matriz y decidir cómo tratarlo.",
+    },
     subsub: [
       { 
         titulo: "1. La Ecuación Fundamental del Riesgo en Seguridad", 
@@ -668,7 +684,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   4: { 
-    mapaConceptual: "Macro: Defensa en Profundidad ➔ Meso: Las 4 Funciones (Disuasión, Detección, Retardo, Respuesta) ➔ Micro: Ecuación de Retardo vs Respuesta y ROSI.",
+    mapaConceptual: {
+      ubicacion: "La defensa en profundidad como arquitectura de protección.",
+      recorrido: "Las cuatro funciones de la seguridad física: disuasión, detección, retardo y respuesta.",
+      resultado: "Podrás comparar el retardo contra el tiempo de respuesta y sustentar una contramedida por su retorno (ROSI).",
+    },
     subsub: [
       { 
         titulo: "1. Arquitectura de Defensa en Profundidad", 
@@ -762,7 +782,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   5: {
-    mapaConceptual: "Macro: La Seguridad como Habilitador del Negocio (Security as a Business Enabler) ➔ Meso: Ciclo ESRM de 4 Fases (Identificar y Priorizar, Mitigar, Responder e Investigar, Aprender y Mejorar) ➔ Micro: Propiedad del Riesgo en el Dueño del Proceso y Distinción Apetito/Tolerancia.",
+    mapaConceptual: {
+      ubicacion: "La seguridad como habilitador del negocio, no como centro de costo.",
+      recorrido: "El ciclo ESRM de cuatro fases: identificar y priorizar, mitigar, responder e investigar, aprender y mejorar.",
+      resultado: "Podrás explicar por qué el dueño del riesgo es el dueño del proceso, y distinguir apetito de tolerancia.",
+    },
     subsub: [
       {
         titulo: "1. Fundamentos y Cambio de Paradigma",
@@ -831,7 +855,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   6: {
-    mapaConceptual: "Macro: Tres Herramientas Distintas (Survey descriptivo ➔ Assessment analítico ➔ Audit de conformidad) ➔ Meso: Ciclo de Auditoría (Alcance, Revisión Documental, Campo, Hallazgos, Informe, Seguimiento) ➔ Micro: Independencia del Auditor, Evidencia Objetiva y Priorización por Riesgo.",
+    mapaConceptual: {
+      ubicacion: "Tres herramientas distintas: el survey describe, el assessment analiza y la auditoría verifica conformidad.",
+      recorrido: "El ciclo de auditoría: alcance, revisión documental, campo, hallazgos, informe y seguimiento.",
+      resultado: "Podrás sostener la independencia del auditor, apoyar un hallazgo en evidencia objetiva y priorizar por riesgo.",
+    },
     subsub: [
       {
         titulo: "1. Survey, Assessment y Audit: Tres Herramientas con Propósitos Distintos",
@@ -913,7 +941,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   7: {
-    mapaConceptual: "Macro: La Ley como Piso Mínimo y el Estándar como Mejor Práctica ➔ Meso: Cuatro Bloques Normativos (Seguridad Privada, Trabajo, Datos Personales, Penal y Sectorial) ➔ Micro: Límites del Uso de la Fuerza, Expectativa Razonable de Privacidad y Responsabilidad Solidaria.",
+    mapaConceptual: {
+      ubicacion: "La ley como piso mínimo y el estándar como mejor práctica.",
+      recorrido: "Los cuatro bloques normativos: seguridad privada, trabajo, datos personales, y penal y sectorial.",
+      resultado: "Podrás fijar los límites del uso de la fuerza, aplicar la expectativa razonable de privacidad y reconocer la responsabilidad solidaria.",
+    },
     subsub: [
       {
         titulo: "1. Jerarquía entre la Ley y el Estándar",
@@ -992,7 +1024,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   8: {
-    mapaConceptual: "Macro: La Documentación como Prueba de Debida Diligencia ➔ Meso: Tres Audiencias (Resumen Ejecutivo, Informe Técnico, Bitácora Operativa) ➔ Micro: Hallazgo Objetivo, Específico y Sustentado en Evidencia.",
+    mapaConceptual: {
+      ubicacion: "La documentación como prueba de debida diligencia.",
+      recorrido: "Las tres audiencias del reporte: resumen ejecutivo, informe técnico y bitácora operativa.",
+      resultado: "Podrás redactar un hallazgo objetivo, específico y sustentado en evidencia, y manejar la cadena de custodia.",
+    },
     subsub: [
       {
         titulo: "1. Para Qué Sirve Documentar",
@@ -1075,7 +1111,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   9: {
-    mapaConceptual: "Macro: Características de un PPS bien diseñado (Protección en Profundidad, Consecuencia Mínima de Falla, Protección Equilibrada) ➔ Meso: Zonas Concéntricas (Perímetro Exterior, Perímetro del Edificio, Áreas Internas) ➔ Micro: Especificación de Cercas, Muros, Barreras Vehiculares, Clear Zone e Iluminación.",
+    mapaConceptual: {
+      ubicacion: "Las tres características de un PPS bien diseñado: protección en profundidad, protección equilibrada y consecuencia mínima de falla.",
+      recorrido: "Las zonas concéntricas: perímetro exterior, perímetro del edificio y áreas internas.",
+      resultado: "Podrás especificar cercas, muros, barreras vehiculares, clear zone e iluminación perimetral.",
+    },
     subsub: [
       {
         titulo: "1. Las Tres Características de un PPS Bien Diseñado",
@@ -1153,7 +1193,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   10: {
-    mapaConceptual: "Macro: Principio de Proporcionalidad (nivel de autenticación según criticidad de la zona) ➔ Meso: Zonas de Seguridad + Ciclo de Vida de la Credencial + Escuelas CPTED ➔ Micro: Factores de Autenticación, Anti-Passback, Fail-Safe/Fail-Secure y Parámetros de Diseño del Entorno.",
+    mapaConceptual: {
+      ubicacion: "El principio de proporcionalidad: el nivel de autenticación se fija según la criticidad de la zona.",
+      recorrido: "Las zonas de seguridad, el ciclo de vida de la credencial y las escuelas del CPTED.",
+      resultado: "Podrás elegir factores de autenticación y resolver anti-passback y fail-safe frente a fail-secure sin romper el life safety.",
+    },
     subsub: [
       {
         titulo: "1. Zonas de Seguridad y Proporcionalidad",
@@ -1237,7 +1281,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   11: {
-    mapaConceptual: "Macro: Función DETECT del modelo de 5 funciones ➔ Meso: Tres Pilares del Sensor (PD, NAR, Vulnerabilidad a la Anulación) + Línea Continua de Detección ➔ Micro: Tecnologías de Sensor, Supervisión de Línea, Tamper, Zone Mapping y Pruebas de Aceptación.",
+    mapaConceptual: {
+      ubicacion: "La función de detección dentro del sistema de protección.",
+      recorrido: "Los tres pilares del sensor: probabilidad de detección, tasa de alarmas no deseadas y vulnerabilidad a la anulación.",
+      resultado: "Podrás elegir la tecnología de sensor, cerrar la línea continua de detección y diseñar las pruebas de aceptación.",
+    },
     subsub: [
       {
         titulo: "1. Función y Lógica del IDS",
@@ -1325,7 +1373,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   12: {
-    mapaConceptual: "Macro: Propósito del Sistema (Monitoreo + Evidencia Forense) ➔ Meso: Niveles de Imagen (Detección, Reconocimiento, Identificación) + Arquitectura (Cámara, VMS, Almacenamiento) ➔ Micro: FOV, fps, WDR, Retención Diferenciada, Cadena de Custodia y Privacidad.",
+    mapaConceptual: {
+      ubicacion: "El doble propósito del video: monitorear en vivo y servir como evidencia forense.",
+      recorrido: "Los niveles de imagen (detección, reconocimiento e identificación) y la arquitectura cámara, VMS y almacenamiento.",
+      resultado: "Podrás definir campo de visión, cuadros por segundo y retención, y proteger la cadena de custodia.",
+    },
     subsub: [
       {
         titulo: "1. Niveles de Imagen según el Propósito",
@@ -1400,7 +1452,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   13: {
-    mapaConceptual: "Macro: Los Cuatro Principios CPTED (Vigilancia Natural, Control Natural de Accesos, Refuerzo Territorial, Mantenimiento) ➔ Meso: La Iluminación como Componente del PPS, no como Servicio de Alumbrado ➔ Micro: Foot-Candles por Zona, Uniformidad, Glare, Temperatura de Color y Luminarias de Emergencia.",
+    mapaConceptual: {
+      ubicacion: "Los cuatro principios del CPTED: vigilancia natural, control natural de accesos, refuerzo territorial y mantenimiento.",
+      recorrido: "La iluminación tratada como componente del sistema de protección, no como servicio de alumbrado.",
+      resultado: "Podrás fijar niveles por zona, uniformidad y temperatura de color, y controlar el deslumbramiento.",
+    },
     subsub: [
       {
         titulo: "1. Los Cuatro Principios del CPTED",
@@ -1456,7 +1512,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   14: {
-    mapaConceptual: "Macro: La Comunicación como Eslabón del Tiempo de Respuesta ➔ Meso: Centro de Control (CCS) con Canales Múltiples e Independientes ➔ Micro: Latencia, Encriptación, Redundancia Real, Modo Degradado, Notificación Masiva y Alarmas de Coacción.",
+    mapaConceptual: {
+      ubicacion: "La comunicación como el eslabón que define el tiempo de respuesta.",
+      recorrido: "El centro de control y sus canales múltiples e independientes.",
+      resultado: "Podrás evaluar latencia, cifrado y redundancia real, y definir el modo degradado y las alarmas de coacción.",
+    },
     subsub: [
       {
         titulo: "1. La Comunicación dentro de la Ecuación de Respuesta",
@@ -1511,7 +1571,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   15: {
-    mapaConceptual: "Macro: Integración como Coordinación entre Sistemas, no como Compatibilidad Técnica ➔ Meso: Situational Awareness vía SOC/PSIM + Diseño Abierto ➔ Micro: ONVIF/OSDP, SPOF, Ciberseguridad del PPS, Gestión de Versiones y Testing de Integración.",
+    mapaConceptual: {
+      ubicacion: "Integrar es coordinar sistemas entre sí, no solo hacerlos técnicamente compatibles.",
+      recorrido: "La conciencia situacional a través del SOC y el PSIM, montada sobre un diseño abierto.",
+      resultado: "Podrás exigir ONVIF y OSDP, detectar puntos únicos de falla y planificar el testing de integración.",
+    },
     subsub: [
       {
         titulo: "1. Qué Significa Integrar",
@@ -1577,7 +1641,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   16: {
-    mapaConceptual: "Macro: Triple Restricción (Alcance, Tiempo, Costo) ➔ Meso: Ciclo de Vida del Proyecto (Iniciación, Planificación, Ejecución, Monitoreo y Control, Cierre) ➔ Micro: Owner's Requirements, WBS, Camino Crítico, Contingencia, CAPEX/OPEX y Dossier de Cierre.",
+    mapaConceptual: {
+      ubicacion: "La triple restricción: alcance, tiempo y costo.",
+      recorrido: "El ciclo de vida del proyecto: iniciación, planificación, ejecución, monitoreo y control, y cierre.",
+      resultado: "Podrás construir una WBS, ubicar el camino crítico, dimensionar la contingencia y separar CAPEX de OPEX.",
+    },
     subsub: [
       {
         titulo: "1. Ciclo de Vida y Triple Restricción",
@@ -1630,7 +1698,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   17: {
-    mapaConceptual: "Macro: Instalado ≠ Comisionado ➔ Meso: Secuencia FAT → SAT → Pruebas Funcionales y de Desempeño → Comisionamiento de Integración → Aceptación ➔ Micro: Protocolo de Pruebas, Ajuste de Sensibilidad, As-Built, Etiquetado, Garantías y Transferencia.",
+    mapaConceptual: {
+      ubicacion: "Instalado no es lo mismo que comisionado.",
+      recorrido: "La secuencia FAT, SAT, pruebas funcionales y de desempeño, comisionamiento de integración y aceptación.",
+      resultado: "Podrás armar el protocolo de pruebas, exigir los planos as-built y conducir la transferencia con garantías.",
+    },
     subsub: [
       {
         titulo: "1. Qué es Comisionar",
@@ -1693,7 +1765,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   18: {
-    mapaConceptual: "Macro: El Sistema se Degrada desde el Día de la Entrega ➔ Meso: Mantenimiento Preventivo + Operación del CCS + Gestión del Ciclo de Vida ➔ Micro: MTBF, KPIs y Uptime, SMA y SLA, Log de Mantenimiento, Rondas, Retención y Contingencia Operacional.",
+    mapaConceptual: {
+      ubicacion: "El sistema empieza a degradarse el día en que se entrega.",
+      recorrido: "Mantenimiento preventivo, operación del centro de control y gestión del ciclo de vida.",
+      resultado: "Podrás seguir MTBF y uptime, negociar un SLA y sostener la contingencia operacional.",
+    },
     subsub: [
       {
         titulo: "1. Mantenimiento Preventivo y Correctivo",
@@ -1750,7 +1826,11 @@ const HANDBOOK_TEORIA = {
     ]
   },
   19: {
-    mapaConceptual: "Macro: Dos Dimensiones (Competencia del Personal de Seguridad + Conciencia de Toda la Organización) ➔ Meso: Modelo Teoría-Demostración-Práctica-Evaluación y Aprendizaje Experiencial ➔ Micro: Inducción, Tabletop, Simulacros, Evaluación de Competencias y Métricas de Resultado.",
+    mapaConceptual: {
+      ubicacion: "Dos dimensiones: la competencia del personal de seguridad y la conciencia de toda la organización.",
+      recorrido: "El modelo teoría, demostración, práctica y evaluación, y el aprendizaje experiencial.",
+      resultado: "Podrás diseñar una inducción, conducir un tabletop o un simulacro y medir su resultado.",
+    },
     subsub: [
       {
         titulo: "1. Las Dos Dimensiones de la Capacitación",
@@ -2717,8 +2797,23 @@ export default function SecurePathPSP() {
                   <div style={{ display: "flex", flexDirection: "column", gap: 20, marginBottom: 24 }}>
                     {HANDBOOK_TEORIA[subtemaActivo]?.mapaConceptual && (
                       <div style={{ background: "rgba(95, 184, 224, 0.08)", border: `1px solid rgba(95, 184, 224, 0.3)`, padding: 16, borderRadius: 8 }}>
-                        <h4 style={{ color: C.blue, marginBottom: 6, fontSize: 14 }}>🗺️ Mapa Conceptual de Ruta</h4>
-                        <p style={{ color: C.white, fontSize: 13, fontFamily: "monospace", lineHeight: 1.4, margin: 0 }}>{HANDBOOK_TEORIA[subtemaActivo].mapaConceptual}</p>
+                        <h4 style={{ color: C.blue, marginBottom: 2, fontSize: 14 }}>🗺️ Ruta de este subtema</h4>
+                        <p style={{ color: C.muted, fontSize: 12, lineHeight: 1.4, margin: "0 0 14px" }}>Dónde encaja lo que vas a estudiar y con qué sales al terminar.</p>
+                        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: 12 }}>
+                          {[
+                            { n: 1, etiqueta: "Dónde estás", texto: HANDBOOK_TEORIA[subtemaActivo].mapaConceptual.ubicacion },
+                            { n: 2, etiqueta: "Qué vas a recorrer", texto: HANDBOOK_TEORIA[subtemaActivo].mapaConceptual.recorrido },
+                            { n: 3, etiqueta: "Con qué sales", texto: HANDBOOK_TEORIA[subtemaActivo].mapaConceptual.resultado },
+                          ].map((paso) => (
+                            <div key={paso.n} style={{ background: "rgba(11, 29, 42, 0.45)", border: `1px solid rgba(95, 184, 224, 0.18)`, borderRadius: 6, padding: "10px 12px" }}>
+                              <div style={{ display: "flex", alignItems: "center", gap: 7, marginBottom: 5 }}>
+                                <span style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 18, height: 18, borderRadius: "50%", background: C.blue, color: C.black, fontSize: 11, fontWeight: 700, flexShrink: 0 }}>{paso.n}</span>
+                                <span style={{ color: C.blue, fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 0.4 }}>{paso.etiqueta}</span>
+                              </div>
+                              <p style={{ color: C.white, fontSize: 13, lineHeight: 1.45, margin: 0 }}>{paso.texto}</p>
+                            </div>
+                          ))}
+                        </div>
                       </div>
                     )}
 
