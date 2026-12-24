@@ -332,15 +332,26 @@ const SUBTEMAS_LISTA = DOMINIOS_CURSO.flatMap(d => d.subtemas);
 
 // MAPA DE VIDEOS 
 const VIDEOS_MAP = {
-  0: "https://drive.google.com/file/d/1CTlCyCBrEwXuz_a-ytYxjO-TFc7SGgm6/preview", 
-  1: "https://drive.google.com/file/d/14WZozh0_pmOTxSZHuiZL6Bccm2zS-rlI/preview", 
-  2: "https://drive.google.com/file/d/1GZdS9IrlIgZQPwD7FfxELz3IfQM-cnXP/preview", 
-  3: "https://drive.google.com/file/d/1UxwSkzAXzwgpXHDWpzvweNvU7nzw8mB_/preview", 
-  4: "https://drive.google.com/file/d/1uRC7eRJrEVZtFGZ_e36aAWwGaL9KbmRm/preview",
-  5: "https://drive.google.com/file/d/1auyouqVIfS96l5HVR-GxTSeHSx1FgDvM/preview",
-  6: "https://drive.google.com/file/d/133m3jn8PP-qCpBdUPoIqcKIWBj4r-0gv/preview",
-  7: "https://drive.google.com/file/d/1hvXERzTYQK4VarcYJzN8sr6apgkw0UYW/preview",
-  8: "https://drive.google.com/file/d/14PnpdGd5aclZ635z0HOxyvkp6cMtot09/preview",
+  0: "https://drive.google.com/file/d/1Q4d2aLpZhfLMMx65ifio0ViyUSv9-OaI/preview", // D1-T1 Caracterizacion de los Activos
+  1: "https://drive.google.com/file/d/1yQULfuFk31wbvyuabX3DeK5lKFqfhm8v/preview", // D1-T2 Analisis de Amenazas
+  2: "https://drive.google.com/file/d/1XNOCRcm76dLs-hWzRkEIs0WjKAsio79Z/preview", // D1-T3 Analisis de Vulnerabilidades
+  3: "https://drive.google.com/file/d/1YNfAwsbRut3NS3hPShEui_nSXuyXhdGT/preview", // D1-T4 Riesgo y Consecuencias
+  4: "https://drive.google.com/file/d/1CovQB2BtYLpnrI0qW0nW-j6-C11nvCYo/preview", // D1-T5 Analisis de Contramedidas
+  5: "https://drive.google.com/file/d/1auyouqVIfS96l5HVR-GxTSeHSx1FgDvM/preview", // D1-T6 Marco ESRM
+  6: "https://drive.google.com/file/d/133m3jn8PP-qCpBdUPoIqcKIWBj4r-0gv/preview", // D1-T7 Inspecciones y Auditorias
+  7: "https://drive.google.com/file/d/1hvXERzTYQK4VarcYJzN8sr6apgkw0UYW/preview", // D1-T8 Requisitos Legales
+  8: "https://drive.google.com/file/d/14PnpdGd5aclZ635z0HOxyvkp6cMtot09/preview", // D1-T9 Documentacion e Informes
+  9: "https://drive.google.com/file/d/1O_g6CHUNkonOxoaxkboZbZY2jlGrheU9/preview", // D2-T1 Barreras Fisicas y Perimetro
+  10: "https://drive.google.com/file/d/1WPpuuwc4xk-iayNSCtYJNVt9sslr9aXL/preview", // D2-T2 Control de Accesos
+  11: "https://drive.google.com/file/d/1NElMHQU521s21-cQvizr0hwEcPdTFe-u/preview", // D2-T3 Deteccion de Intrusos
+  12: "https://drive.google.com/file/d/1ELBueKPJizZJWAtkNG27crXcz0VhdcDW/preview", // D2-T4 Videovigilancia
+  13: "https://drive.google.com/file/d/1x6Z9iBXRyBWwui9PZIgq0BgCwSRkLM9U/preview", // D2-T5 Iluminacion y CPTED
+  14: "https://drive.google.com/file/d/1XoloUzZXkN-ia5VVOA0vxpypRCrB6Quj/preview", // D2-T6 Comunicaciones
+  15: "https://drive.google.com/file/d/1hm9NjmTGX5KzkYLahpzdioBTiL9b3BWk/preview", // D2-T7 Integracion y Convergencia
+  16: "https://drive.google.com/file/d/11QNTyGxnP-eqTFpOw9ghXDpqxAmtJN92/preview", // D3-T1 Gestion de Proyectos
+  17: "https://drive.google.com/file/d/1eZNCZRFI4oYEHTYJQ2l8nrH-flfMfmD7/preview", // D3-T2 Instalacion y Comisionamiento
+  18: "https://drive.google.com/file/d/1WyXx40lpK9ElNIn_yRKtUt6KgYu5UdM8/preview", // D3-T3 Operacion y Mantenimiento
+  19: "https://drive.google.com/file/d/1a-IhCblpA58ispQiyknCOMEhpd6LQ0Hd/preview", // D3-T4 Capacitacion y Ejercicios
 };
 
 const ACTIVIDADES_MAP = {
@@ -348,15 +359,26 @@ const ACTIVIDADES_MAP = {
 };
 
 const VIDEOS_VIEW_MAP = {
-  0: "https://drive.google.com/file/d/1CTlCyCBrEwXuz_a-ytYxjO-TFc7SGgm6/view?usp=sharing",
-  1: "https://drive.google.com/file/d/14WZozh0_pmOTxSZHuiZL6Bccm2zS-rlI/view?usp=sharing",
-  2: "https://drive.google.com/file/d/1GZdS9IrlIgZQPwD7FfxELz3IfQM-cnXP/view?usp=sharing",
-  3: "https://drive.google.com/file/d/1UxwSkzAXzwgpXHDWpzvweNvU7nzw8mB_/view?usp=sharing",
-  4: "https://drive.google.com/file/d/1uRC7eRJrEVZtFGZ_e36aAWwGaL9KbmRm/view?usp=sharing",
-  5: "https://drive.google.com/file/d/1auyouqVIfS96l5HVR-GxTSeHSx1FgDvM/view?usp=sharing",
-  6: "https://drive.google.com/file/d/133m3jn8PP-qCpBdUPoIqcKIWBj4r-0gv/view?usp=sharing",
-  7: "https://drive.google.com/file/d/1hvXERzTYQK4VarcYJzN8sr6apgkw0UYW/view?usp=sharing",
-  8: "https://drive.google.com/file/d/14PnpdGd5aclZ635z0HOxyvkp6cMtot09/view?usp=sharing",
+  0: "https://drive.google.com/file/d/1Q4d2aLpZhfLMMx65ifio0ViyUSv9-OaI/view?usp=sharing", // D1-T1 Caracterizacion de los Activos
+  1: "https://drive.google.com/file/d/1yQULfuFk31wbvyuabX3DeK5lKFqfhm8v/view?usp=sharing", // D1-T2 Analisis de Amenazas
+  2: "https://drive.google.com/file/d/1XNOCRcm76dLs-hWzRkEIs0WjKAsio79Z/view?usp=sharing", // D1-T3 Analisis de Vulnerabilidades
+  3: "https://drive.google.com/file/d/1YNfAwsbRut3NS3hPShEui_nSXuyXhdGT/view?usp=sharing", // D1-T4 Riesgo y Consecuencias
+  4: "https://drive.google.com/file/d/1CovQB2BtYLpnrI0qW0nW-j6-C11nvCYo/view?usp=sharing", // D1-T5 Analisis de Contramedidas
+  5: "https://drive.google.com/file/d/1auyouqVIfS96l5HVR-GxTSeHSx1FgDvM/view?usp=sharing", // D1-T6 Marco ESRM
+  6: "https://drive.google.com/file/d/133m3jn8PP-qCpBdUPoIqcKIWBj4r-0gv/view?usp=sharing", // D1-T7 Inspecciones y Auditorias
+  7: "https://drive.google.com/file/d/1hvXERzTYQK4VarcYJzN8sr6apgkw0UYW/view?usp=sharing", // D1-T8 Requisitos Legales
+  8: "https://drive.google.com/file/d/14PnpdGd5aclZ635z0HOxyvkp6cMtot09/view?usp=sharing", // D1-T9 Documentacion e Informes
+  9: "https://drive.google.com/file/d/1O_g6CHUNkonOxoaxkboZbZY2jlGrheU9/view?usp=sharing", // D2-T1 Barreras Fisicas y Perimetro
+  10: "https://drive.google.com/file/d/1WPpuuwc4xk-iayNSCtYJNVt9sslr9aXL/view?usp=sharing", // D2-T2 Control de Accesos
+  11: "https://drive.google.com/file/d/1NElMHQU521s21-cQvizr0hwEcPdTFe-u/view?usp=sharing", // D2-T3 Deteccion de Intrusos
+  12: "https://drive.google.com/file/d/1ELBueKPJizZJWAtkNG27crXcz0VhdcDW/view?usp=sharing", // D2-T4 Videovigilancia
+  13: "https://drive.google.com/file/d/1x6Z9iBXRyBWwui9PZIgq0BgCwSRkLM9U/view?usp=sharing", // D2-T5 Iluminacion y CPTED
+  14: "https://drive.google.com/file/d/1XoloUzZXkN-ia5VVOA0vxpypRCrB6Quj/view?usp=sharing", // D2-T6 Comunicaciones
+  15: "https://drive.google.com/file/d/1hm9NjmTGX5KzkYLahpzdioBTiL9b3BWk/view?usp=sharing", // D2-T7 Integracion y Convergencia
+  16: "https://drive.google.com/file/d/11QNTyGxnP-eqTFpOw9ghXDpqxAmtJN92/view?usp=sharing", // D3-T1 Gestion de Proyectos
+  17: "https://drive.google.com/file/d/1eZNCZRFI4oYEHTYJQ2l8nrH-flfMfmD7/view?usp=sharing", // D3-T2 Instalacion y Comisionamiento
+  18: "https://drive.google.com/file/d/1WyXx40lpK9ElNIn_yRKtUt6KgYu5UdM8/view?usp=sharing", // D3-T3 Operacion y Mantenimiento
+  19: "https://drive.google.com/file/d/1a-IhCblpA58ispQiyknCOMEhpd6LQ0Hd/view?usp=sharing", // D3-T4 Capacitacion y Ejercicios
 };
 
 const ACTIVIDADES_VIEW_MAP = {
